@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T04:26:17+09:00",
+  "updated_at": "2026-11-29T04:36:17+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -149,11 +149,7 @@
       "display_name": "琉楓",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/20a3269d-b5ee-4358-9d32-7f45c849ea46-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/yuzumal_vtuber",
-      "is_live": true,
-      "title": "#Losグラ 明日で最終日らしい… #32",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-11-28T12:15:10Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yuzumal_vtuber-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
