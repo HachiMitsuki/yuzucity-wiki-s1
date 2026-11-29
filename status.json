@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T21:46:33+09:00",
+  "updated_at": "2026-11-29T22:01:32+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -861,11 +861,7 @@
       "display_name": "氷折ロスト",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/61c5e1cf-f6fd-4e75-9ca0-99c9c7c3e4df-profile_image-300x300.jpeg",
       "channel_url": "https://www.twitch.tv/hiori_rost",
-      "is_live": true,
-      "title": "【チル配信/初見大歓迎】どうやら休んでる間にギャングになってるらしい #day2【 #NOVILLTOWN 】#HioriRost_LIVE",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-11-29T12:44:37Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hiori_rost-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -1071,7 +1067,11 @@
       "display_name": "酒白ﾚｲ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/0944bc5c-b13d-4b0c-b353-015692e9d252-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/sakeshiro_rei",
-      "is_live": false
+      "is_live": true,
+      "title": "【飲酒】昇格戦か？",
+      "game_name": "VALORANT",
+      "started_at": "2026-11-29T12:59:28Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakeshiro_rei-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
