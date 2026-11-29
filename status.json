@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T15:01:23+09:00",
+  "updated_at": "2026-11-29T15:16:24+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -475,11 +475,7 @@
       "display_name": "黒夏クロ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/da704d4c-c97d-4a2b-bd3a-91dbbfd451d7-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/kuronatu_3367",
-      "is_live": true,
-      "title": "暗黒騎士修行、参加自由",
-      "game_name": "FINAL FANTASY XIV ONLINE",
-      "started_at": "2026-11-29T03:40:40Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kuronatu_3367-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -885,7 +881,7 @@
       "channel_url": "https://www.twitch.tv/dmist",
       "is_live": true,
       "title": "芋ーランク",
-      "game_name": "VALORANT",
+      "game_name": "Apex Legends",
       "started_at": "2026-11-29T04:53:13Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dmist-{width}x{height}.jpg"
     },
