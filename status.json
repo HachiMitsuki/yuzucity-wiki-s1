@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T13:26:21+09:00",
+  "updated_at": "2026-11-29T13:51:22+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -313,7 +313,11 @@
       "display_name": "空凪紫雨",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/fbe6e87f-adf1-47af-b368-1609dcf473d1-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/soranagishigure",
-      "is_live": false
+      "is_live": true,
+      "title": "APEXランクw/けんぴ姉、なかまさパパ",
+      "game_name": "Apex Legends",
+      "started_at": "2026-11-29T04:50:07Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_soranagishiu-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
