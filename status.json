@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T00:31:28+09:00",
+  "updated_at": "2026-11-30T01:31:27+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -615,7 +615,11 @@
       "display_name": "nabisco_ritz",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ff891d94-6a27-4f6e-9792-168a596d7a4a-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/nabisco_ritz",
-      "is_live": false
+      "is_live": true,
+      "title": "【ROBRUN】草を育ててみようの回【ゲーム雑談】",
+      "game_name": "ROB RUN",
+      "started_at": "2026-11-29T16:30:34Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nabisco_ritz-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -1053,7 +1057,7 @@
       "channel_url": "https://www.twitch.tv/sakeshiro_rei",
       "is_live": true,
       "title": "【飲酒】昇格戦か？",
-      "game_name": "VALORANT",
+      "game_name": "Just Chatting",
       "started_at": "2026-11-29T12:59:28Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakeshiro_rei-{width}x{height}.jpg"
     },
