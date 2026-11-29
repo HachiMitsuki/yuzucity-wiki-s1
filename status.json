@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T17:41:26+09:00",
+  "updated_at": "2026-11-29T18:01:28+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -267,7 +267,11 @@
       "display_name": "湊星いぐれ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/af6d5bbc-39ba-4a25-900d-0dc1ec879c86-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/i_minatoboshi",
-      "is_live": false
+      "is_live": true,
+      "title": "【 #NOVILLTOWN 】3日目 珍しい警察が見れるらしい【湊星いぐれ視点】 #Fivem #スト鯖",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-11-29T08:59:31Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_i_minatoboshi-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -341,11 +345,7 @@
       "display_name": "わぁむっぽいなにか",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e647dc61-28e6-4e76-b8bd-450c55515662-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/warm_kntr",
-      "is_live": true,
-      "title": "【Overwatch】少しだけ！ランクとか頑張ろう！",
-      "game_name": "Overwatch",
-      "started_at": "2026-11-29T06:32:20Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_warm_kntr-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
