@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T23:31:30+09:00",
+  "updated_at": "2026-11-29T23:41:29+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -288,9 +288,9 @@
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/af6d5bbc-39ba-4a25-900d-0dc1ec879c86-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/i_minatoboshi",
       "is_live": true,
-      "title": "【 #ADDONZERO 】2日目 紫らしいよ【湊星いぐれ視点】 #Fivem #スト鯖",
+      "title": "【 #NOVILLTOWN 】3日目その2  珍しい警察が見れるらしい【湊星いぐれ視点】 #Fivem #スト鯖",
       "game_name": "Grand Theft Auto V",
-      "started_at": "2026-11-29T11:35:43Z",
+      "started_at": "2026-11-29T14:32:25Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_i_minatoboshi-{width}x{height}.jpg"
     },
     {
@@ -484,8 +484,8 @@
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/567c0e08-fc4a-4db6-9cb7-69b66a5fa25a-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/limesan_ttv",
       "is_live": true,
-      "title": "【デルラス】あっという間の瞬間でした！みんなにご挨拶",
-      "game_name": "Rust",
+      "title": "【VALORANT】Rustスト鯖お疲れ様でした！➤ソロコンペです！",
+      "game_name": "VALORANT",
       "started_at": "2026-11-29T12:40:41Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_limesan_ttv-{width}x{height}.jpg"
     },
@@ -747,11 +747,7 @@
       "display_name": "ラムダーク",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/1fc33f26-a838-4eb8-9927-0885b58f921c-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/rumd4rk_ttv",
-      "is_live": true,
-      "title": "【SOLO】お久しぶりです",
-      "game_name": "VALORANT",
-      "started_at": "2026-11-29T12:37:46Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rumd4rk_ttv-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
