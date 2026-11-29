@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T21:01:30+09:00",
+  "updated_at": "2026-11-29T21:11:30+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -265,7 +265,11 @@
       "display_name": "tosshi2532",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ed91c879-ec3a-4fb5-9376-e1e6b4a42404-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/tosshi2532",
-      "is_live": false
+      "is_live": true,
+      "title": "【和GTA】今日も無限往復",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-11-29T12:09:47Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tosshi2532-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -786,9 +790,9 @@
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/51588f68-3aee-40b5-8ee6-fcf0d4cf23ea-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/les_i7",
       "is_live": true,
-      "title": "【NOVILLTWON】Day3 俺はポリだ",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-11-29T08:32:03Z",
+      "title": "【OW】GR33N",
+      "game_name": "Overwatch",
+      "started_at": "2026-11-29T12:02:08Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_les_i7-{width}x{height}.jpg"
     },
     {
