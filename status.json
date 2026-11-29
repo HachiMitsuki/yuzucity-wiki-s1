@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T21:41:33+09:00",
+  "updated_at": "2026-11-29T21:46:33+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -587,7 +587,11 @@
       "display_name": "thanatos4090",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/9c623b59-3d18-4797-82cf-42a9bbfb836b-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/thanatos4090",
-      "is_live": false
+      "is_live": true,
+      "title": "【ストグラFV Casual】 Day 144 星空 #ストグラFV_CASUAL",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-11-29T12:41:15Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_thanatos4090-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -857,7 +861,11 @@
       "display_name": "氷折ロスト",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/61c5e1cf-f6fd-4e75-9ca0-99c9c7c3e4df-profile_image-300x300.jpeg",
       "channel_url": "https://www.twitch.tv/hiori_rost",
-      "is_live": false
+      "is_live": true,
+      "title": "【チル配信/初見大歓迎】どうやら休んでる間にギャングになってるらしい #day2【 #NOVILLTOWN 】#HioriRost_LIVE",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-11-29T12:44:37Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hiori_rost-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -941,7 +949,11 @@
       "display_name": "甘兎さく",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/3dee1218-6d1d-4d62-82b3-1f4eb7e00527-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/amausaku",
-      "is_live": false
+      "is_live": true,
+      "title": "【#LOSグラ】最高のヒーローに#18",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-11-29T12:43:07Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_amausaku-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
