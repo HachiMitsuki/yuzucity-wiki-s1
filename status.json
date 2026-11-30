@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T02:21:22+09:00",
+  "updated_at": "2026-12-01T02:41:21+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -567,11 +567,7 @@
       "display_name": "thanatos4090",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/9c623b59-3d18-4797-82cf-42a9bbfb836b-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/thanatos4090",
-      "is_live": true,
-      "title": "【デジモンワールド2】続ファイル島 #20",
-      "game_name": "Digimon World 2",
-      "started_at": "2026-11-30T15:06:37Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_thanatos4090-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -668,7 +664,7 @@
       "is_live": true,
       "title": "【VALORANT】今日はトロール来るなよ？",
       "game_name": "VALORANT",
-      "started_at": "2026-11-30T15:01:26Z",
+      "started_at": "2026-11-30T17:27:58Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sikinodori-{width}x{height}.jpg"
     },
     {
