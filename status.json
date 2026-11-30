@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T20:51:25+09:00",
+  "updated_at": "2026-11-30T20:56:26+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -651,7 +651,11 @@
       "display_name": "タケパパ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/8fedbfc4-4e2c-4596-8d6c-0cf209ee8dcb-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/takeshipapa",
-      "is_live": false
+      "is_live": true,
+      "title": "MIOでPD 3日目",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-11-30T11:51:29Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_takeshipapa-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
