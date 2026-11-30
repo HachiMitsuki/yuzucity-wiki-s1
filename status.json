@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T23:51:24+09:00",
+  "updated_at": "2026-12-01T00:06:24+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -685,7 +685,11 @@
       "display_name": "しきのどり",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/75c82b09-6981-4ce5-8fe4-1c3f3370d88b-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/sikinodori",
-      "is_live": false
+      "is_live": true,
+      "title": "【VALORANT】今日はトロール来るなよ？",
+      "game_name": "VALORANT",
+      "started_at": "2026-11-30T15:01:26Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sikinodori-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -1057,11 +1061,7 @@
       "display_name": "かけたやん",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e7b767c7-a93c-4adc-8285-6ba12768b0be-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/tayannn17",
-      "is_live": true,
-      "title": "【NovillTown β】4日目 既にお金の使い道がない【宇品 凛】",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-11-30T11:47:00Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tayannn17-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
