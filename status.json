@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T23:16:27+09:00",
+  "updated_at": "2026-11-30T23:21:26+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -79,7 +79,11 @@
       "display_name": "黒島みそぎ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/83688376-93e6-419d-8119-c806d19dce6d-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/kurosimamisogi",
-      "is_live": false
+      "is_live": true,
+      "title": "【OW】 少しだけ配信じゃあああタンク！！【初見歓迎】",
+      "game_name": "Overwatch",
+      "started_at": "2026-11-30T14:19:27Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kurosimamisogi-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -357,7 +361,11 @@
       "display_name": "わぁむっぽいなにか",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e647dc61-28e6-4e76-b8bd-450c55515662-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/warm_kntr",
-      "is_live": false
+      "is_live": true,
+      "title": "【Coffee Talk】＃２ 喫茶店の店長になります",
+      "game_name": "Coffee Talk",
+      "started_at": "2026-11-30T14:16:54Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_warm_kntr-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -1094,7 +1102,7 @@
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/28aa02ec-5a88-40a5-82e3-4ea0ab6abe57-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/minaseshinji",
       "is_live": true,
-      "title": "【#バイオハザードRE2】バイオ１諦めて２から全部する！ホラゲ苦手がするバイオスタート！ #1",
+      "title": "【#バイオハザードRE2】バイオ１諦めて２から全部する！ホラゲ苦手がするバイオスタート！ #2",
       "game_name": "Resident Evil 2",
       "started_at": "2026-11-30T14:15:42Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_minaseshinji-{width}x{height}.jpg"
