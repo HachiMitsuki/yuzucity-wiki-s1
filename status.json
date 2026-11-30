@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T02:41:21+09:00",
+  "updated_at": "2026-12-01T02:46:23+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -505,11 +505,7 @@
       "display_name": "水嶺さめ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/38396cb4-476d-4114-8213-9397dba03f9a-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/samebxs",
-      "is_live": true,
-      "title": "【#NOVILLTOWN 】個人医!のんびりやります！／月城さめ 支店",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-11-30T13:19:42Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_samebxs-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -765,11 +761,7 @@
       "display_name": "Les_i7",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/51588f68-3aee-40b5-8ee6-fcf0d4cf23ea-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/les_i7",
-      "is_live": true,
-      "title": "【NOVILLTOWN】Day4 俺はポリだ",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-11-30T08:05:21Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_les_i7-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -987,11 +979,7 @@
       "display_name": "夢ヶ咲よう",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/9e22c5c8-b2cb-4f21-8c8d-bbd0a70875af-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/yumegasaki_vt",
-      "is_live": true,
-      "title": "【 #GTA 】おきた day4 月城よう視点 #NOVILLTOWN",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-11-30T14:04:26Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yumegasaki_vt-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
