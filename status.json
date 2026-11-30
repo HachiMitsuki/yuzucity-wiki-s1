@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T20:41:25+09:00",
+  "updated_at": "2026-11-30T20:51:25+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -1021,7 +1021,11 @@
       "display_name": "かけたやん",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e7b767c7-a93c-4adc-8285-6ba12768b0be-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/tayannn17",
-      "is_live": false
+      "is_live": true,
+      "title": "【NovillTown β】4日目 既にお金の使い道がない【宇品 凛】",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-11-30T11:47:00Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tayannn17-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
