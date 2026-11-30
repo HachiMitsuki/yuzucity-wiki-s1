@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T23:31:25+09:00",
+  "updated_at": "2026-11-30T23:41:25+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -141,11 +141,7 @@
       "display_name": "こゆきくん",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/524473b5-a2a9-4fdf-b92f-91dc01ca8a26-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/nix_yuki0",
-      "is_live": true,
-      "title": "【肝試しオンライン】WIPE OUTメンバーで肝試しじゃ",
-      "game_name": "Kimodameshi Online",
-      "started_at": "2026-11-30T13:09:33Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nix_yuki0-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -471,11 +467,7 @@
       "display_name": "らいむさん",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/567c0e08-fc4a-4db6-9cb7-69b66a5fa25a-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/limesan_ttv",
-      "is_live": true,
-      "title": "【肝試しオンライン】ゆずギャングメンバーと肝試し！",
-      "game_name": "Kimodameshi Online",
-      "started_at": "2026-11-30T13:10:46Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_limesan_ttv-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -794,7 +786,7 @@
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/51588f68-3aee-40b5-8ee6-fcf0d4cf23ea-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/les_i7",
       "is_live": true,
-      "title": "【NOVILLTWON】Day4 俺はポリだ",
+      "title": "【NOVILLTOWN】Day4 俺はポリだ",
       "game_name": "Grand Theft Auto V",
       "started_at": "2026-11-30T08:05:21Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_les_i7-{width}x{height}.jpg"
