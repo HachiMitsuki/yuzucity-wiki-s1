@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T20:31:25+09:00",
+  "updated_at": "2026-11-30T20:41:25+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -305,7 +305,11 @@
       "display_name": "おぱんおじさん",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/225c9ba6-965e-4e35-90cc-4f6edb019162-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/opan_tyuu2",
-      "is_live": false
+      "is_live": true,
+      "title": "【NOVILLTOWN 】わんわんお（∪＾ω＾）😇【4日目】",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-11-30T11:37:37Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_opan_tyuu2-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -395,7 +399,11 @@
       "display_name": "クレイジーパンダ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/3ea4c9c7-58a4-4c83-b171-14f573ce6f91-profile_image-300x300.jpeg",
       "channel_url": "https://www.twitch.tv/karagenki0011",
-      "is_live": false
+      "is_live": true,
+      "title": "【#ストグラFV】弦貴の日常",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-11-30T11:38:39Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_crazypanda_0011-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -603,11 +611,7 @@
       "display_name": "nabisco_ritz",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ff891d94-6a27-4f6e-9792-168a596d7a4a-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/nabisco_ritz",
-      "is_live": true,
-      "title": "【ROBRUN】引っ越し費用を貯めよう【ゲーム雑談】",
-      "game_name": "ROB RUN",
-      "started_at": "2026-11-30T08:51:11Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nabisco_ritz-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
