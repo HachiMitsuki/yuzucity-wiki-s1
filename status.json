@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T23:06:28+09:00",
+  "updated_at": "2026-11-30T23:11:27+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -875,11 +875,7 @@
       "display_name": "月下時雨",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/282516fb-e378-4fab-9a01-46e0efb955ed-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/gekka_shigure",
-      "is_live": true,
-      "title": "地底組のvalheim #42 極北編",
-      "game_name": "Valheim",
-      "started_at": "2026-11-30T11:58:03Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_gekka_shigure-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -993,7 +989,11 @@
       "display_name": "還路くがな",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/7d942085-c1a9-41e8-a2d0-58387befded2-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/kugana00",
-      "is_live": false
+      "is_live": true,
+      "title": "【GTARP鯖/NOVILL街】武器屋さん補佐視点 還路くがなが仕事する",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-11-30T14:10:36Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kugana00-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
