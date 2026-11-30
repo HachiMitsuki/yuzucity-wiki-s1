@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T13:26:18+09:00",
+  "updated_at": "2026-11-30T14:01:18+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -884,7 +884,7 @@
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/dd0b99e8-df1f-4ff6-a221-5f5c43ab932a-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/esukanoo",
       "is_live": true,
-      "title": "VALO配信 今日はVALOします。 いろんな方から俺はシル2じゃないといわれるのでさっさとぬけたい 疲れているので短めです。",
+      "title": "VALO配信 今日はVALOします。 いろんな方から俺はシル2じゃないといわれるのでさっさとぬけたい",
       "game_name": "VALORANT",
       "started_at": "2026-11-30T04:25:36Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_esukanoo-{width}x{height}.jpg"
@@ -977,7 +977,11 @@
       "display_name": "かけたやん",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e7b767c7-a93c-4adc-8285-6ba12768b0be-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/tayannn17",
-      "is_live": false
+      "is_live": true,
+      "title": "【第五人格】テスト配信！ハンターランク",
+      "game_name": "Identity V",
+      "started_at": "2026-11-30T04:56:21Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tayannn17-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
