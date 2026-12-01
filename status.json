@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T20:56:28+09:00",
+  "updated_at": "2026-12-01T21:01:27+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -333,7 +333,11 @@
       "display_name": "空凪紫雨",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/fbe6e87f-adf1-47af-b368-1609dcf473d1-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/soranagishigure",
-      "is_live": false
+      "is_live": true,
+      "title": "FiveM MioPD これからFiveM配信はMioがメイン",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-12-01T12:00:02Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_soranagishiu-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -765,11 +769,7 @@
       "display_name": "Les_i7",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/51588f68-3aee-40b5-8ee6-fcf0d4cf23ea-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/les_i7",
-      "is_live": true,
-      "title": "【Sunrise】Day1 なんしよかな",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-01T10:27:57Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_les_i7-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -981,11 +981,7 @@
       "display_name": "せつかだよぉ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/c2e1ab5d-9204-492d-953a-52e3fa071177-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/setukaimaboku",
-      "is_live": true,
-      "title": "【#Katacity】狼が警察を頑張るお話 捜査一課編 #3",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-01T10:45:58Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_setukaimaboku-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
