@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T20:41:27+09:00",
+  "updated_at": "2026-12-01T20:56:28+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -1005,11 +1005,7 @@
       "display_name": "ayayadreams",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/fc11c8e6-34fb-48bd-8e93-1adadf833ae3-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/ayayadreams",
-      "is_live": true,
-      "title": "少しだけ出勤【NOVILLTOWN】",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-01T08:51:52Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ayayadreams-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
