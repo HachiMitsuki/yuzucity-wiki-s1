@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T17:56:24+09:00",
+  "updated_at": "2026-12-01T18:06:25+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -891,7 +891,7 @@
       "channel_url": "https://www.twitch.tv/amausaku",
       "is_live": true,
       "title": "【#NOVILLTOWN】こんにちわ、武器屋です#1",
-      "game_name": "VALORANT",
+      "game_name": "Grand Theft Auto V",
       "started_at": "2026-12-01T08:28:28Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_amausaku-{width}x{height}.jpg"
     },
@@ -943,7 +943,11 @@
       "display_name": "テキーラのカイさん",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/2a57578e-4f83-40f3-b286-65f016ea6538-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/gryokan",
-      "is_live": false
+      "is_live": true,
+      "title": "GTA5 NOVILLTOWN4日目 ファーム担当頑張ります",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-12-01T09:05:41Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_gryokan-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
