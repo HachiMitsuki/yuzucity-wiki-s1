@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T19:21:24+09:00",
+  "updated_at": "2026-12-01T19:31:25+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -133,7 +133,11 @@
       "display_name": "こゆきくん",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/524473b5-a2a9-4fdf-b92f-91dc01ca8a26-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/nix_yuki0",
-      "is_live": false
+      "is_live": true,
+      "title": "【Sunrise Town】綿雪ニア視点 Day１",
+      "game_name": "Grand Theft Auto VI",
+      "started_at": "2026-12-01T10:30:09Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nix_yuki0-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -762,9 +766,9 @@
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/51588f68-3aee-40b5-8ee6-fcf0d4cf23ea-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/les_i7",
       "is_live": true,
-      "title": "【NOVILLTOWN】Day5 俺はポリだ",
+      "title": "【Sunrise】Day1 なんしよかな",
       "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-01T08:05:01Z",
+      "started_at": "2026-12-01T10:27:57Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_les_i7-{width}x{height}.jpg"
     },
     {
@@ -905,11 +909,7 @@
       "display_name": "甘兎さく",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/3dee1218-6d1d-4d62-82b3-1f4eb7e00527-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/amausaku",
-      "is_live": true,
-      "title": "【#NOVILLTOWN】こんにちわ、武器屋です#1",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-01T08:28:28Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_amausaku-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
