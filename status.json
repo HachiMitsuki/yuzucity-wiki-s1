@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T23:11:27+09:00",
+  "updated_at": "2026-12-01T23:21:27+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -287,11 +287,7 @@
       "display_name": "湊星いぐれ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/af6d5bbc-39ba-4a25-900d-0dc1ec879c86-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/i_minatoboshi",
-      "is_live": true,
-      "title": "【 #ADDONZERO 】3日目 明日ギャング抽選だって【湊星いぐれ視点】 #Fivem #スト鯖",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-01T08:33:55Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_i_minatoboshi-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -345,11 +341,7 @@
       "display_name": "空凪紫雨",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/fbe6e87f-adf1-47af-b368-1609dcf473d1-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/soranagishigure",
-      "is_live": true,
-      "title": "FiveM MioPD これからFiveM配信はMioがメイン",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-01T12:00:02Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_soranagishiu-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -607,7 +599,11 @@
       "display_name": "thanatos4090",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/9c623b59-3d18-4797-82cf-42a9bbfb836b-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/thanatos4090",
-      "is_live": false
+      "is_live": true,
+      "title": "【ストグラFV Casual】 Day 145 未定 #ストグラFV_CASUAL",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-12-01T14:17:41Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_thanatos4090-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -1039,7 +1035,11 @@
       "display_name": "夢ヶ咲よう",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/9e22c5c8-b2cb-4f21-8c8d-bbd0a70875af-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/yumegasaki_vt",
-      "is_live": false
+      "is_live": true,
+      "title": "【 #GTA 】最近たくさん寝てしまうみたい day5 月城よう視点 #NOVILLTOWN",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-12-01T14:20:12Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yumegasaki_vt-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
