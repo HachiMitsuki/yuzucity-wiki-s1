@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T19:31:25+09:00",
+  "updated_at": "2026-12-01T19:36:25+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -197,7 +197,11 @@
       "display_name": "千紫万紅",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/29efe5ed-d291-429c-bee8-eca3cb5f3335-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/senshi_bankou",
-      "is_live": false
+      "is_live": true,
+      "title": "【#lobotomycorporation 】Lobotomy CorporationをやってみるThe Seventh Day 【千紫万紅】",
+      "game_name": "Lobotomy Corporation",
+      "started_at": "2026-12-01T10:34:06Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_senshi_bankou-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -523,11 +527,7 @@
       "display_name": "たくるす",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/28ee9b13-57e0-4828-9b2c-e7b126775c20-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/takurusu8",
-      "is_live": true,
-      "title": "【 Minecraft | #ねおクラ2nd 】 #55 午後はゆったり探索といきますか | たくるす【初見さん・コメント・ROM専大歓迎・JP/EN】",
-      "game_name": "Minecraft",
-      "started_at": "2026-12-01T07:19:26Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_takurusu8-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
