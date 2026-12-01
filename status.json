@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T19:51:24+09:00",
+  "updated_at": "2026-12-01T20:16:26+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -369,11 +369,7 @@
       "display_name": "よっしー_チャンネル",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/3bf06365-99cb-410c-aedd-d1a243de45b6-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/channel_yoshi",
-      "is_live": true,
-      "title": "【Phasmophobia】#2 飲酒ソロでお化け判別！",
-      "game_name": "Phasmophobia",
-      "started_at": "2026-12-01T10:04:10Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_channel_yoshi-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -621,11 +617,7 @@
       "display_name": "おかずいずふぁっと",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/cc143232-8c4f-44e2-b54e-25fad7f86b2c-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/eclail_faronn",
-      "is_live": true,
-      "title": "【デブが顔出し】LOL辞められなくなった男【LOL】",
-      "game_name": "League of Legends",
-      "started_at": "2026-12-01T08:38:44Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_eclail_faronn-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
