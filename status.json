@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T20:56:28+09:00",
+  "updated_at": "2026-12-02T21:01:30+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -291,7 +291,11 @@
       "display_name": "十一月祐",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/63b9049d-13bc-4fa2-b1b5-f202d74e8924-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/totsugi_yu",
-      "is_live": false
+      "is_live": true,
+      "title": "【ROBRUN】色々改善されたらしいのでワイプ",
+      "game_name": "ROB RUN",
+      "started_at": "2026-12-02T12:00:35Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_totsugi_yu-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -521,11 +525,7 @@
       "display_name": "水嶺さめ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/38396cb4-476d-4114-8213-9397dba03f9a-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/samebxs",
-      "is_live": true,
-      "title": "【#NOVILLTOWN 】２１時まで！のんびりやりますよ～／月城さめ 支店",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-02T09:49:21Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_samebxs-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -673,7 +673,11 @@
       "display_name": "しきのどり",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/75c82b09-6981-4ce5-8fe4-1c3f3370d88b-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/sikinodori",
-      "is_live": false
+      "is_live": true,
+      "title": "【VALORANT】たいがさんたちとフルパヴァロコラボ ゴル1 55～",
+      "game_name": "VALORANT",
+      "started_at": "2026-12-02T11:59:00Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sikinodori-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
