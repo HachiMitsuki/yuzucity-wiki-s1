@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T22:06:31+09:00",
+  "updated_at": "2026-12-02T22:11:39+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -981,11 +981,7 @@
       "display_name": "架空らの",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/08f9cf77-f041-4085-8b62-9a83ad781ef1-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/ranokaku_u",
-      "is_live": true,
-      "title": "【#SunriseTown】2日目の新人PD23時まで",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-02T11:43:06Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ranokaku_u-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -1111,7 +1107,11 @@
       "display_name": "六識ムイカ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/06c68d5b-931d-4919-b653-707df220edf5-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/muishiki_jp",
-      "is_live": false
+      "is_live": true,
+      "title": "NOVILLTOWN 1日目 ヨツカ視点",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-12-02T13:07:32Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_muishiki_jp-{width}x{height}.jpg"
     },
     {
       "platform": "youtube",
