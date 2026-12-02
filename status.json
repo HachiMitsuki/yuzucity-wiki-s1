@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T22:01:31+09:00",
+  "updated_at": "2026-12-02T22:06:31+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -205,11 +205,7 @@
       "display_name": "千紫万紅",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/29efe5ed-d291-429c-bee8-eca3cb5f3335-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/senshi_bankou",
-      "is_live": true,
-      "title": "【#存在しないあなた、と私 】気になってた存在/しないあなた、と私をやってみる！ 【千紫万紅】",
-      "game_name": "The NOexistenceN of you AND me",
-      "started_at": "2026-12-02T10:26:15Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_senshi_bankou-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -365,11 +361,7 @@
       "display_name": "わぁむっぽいなにか",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e647dc61-28e6-4e76-b8bd-450c55515662-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/warm_kntr",
-      "is_live": true,
-      "title": "【League of Legends】初心者です",
-      "game_name": "League of Legends",
-      "started_at": "2026-12-02T10:28:18Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_warm_kntr-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -1105,7 +1097,11 @@
       "display_name": "水瀬しんじ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/28aa02ec-5a88-40a5-82e3-4ea0ab6abe57-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/minaseshinji",
-      "is_live": false
+      "is_live": true,
+      "title": "【バイオハザード：RE2】２から全部する！ホラゲ苦手のビビリがするバイオスタート！ #3",
+      "game_name": "Resident Evil 2",
+      "started_at": "2026-12-02T13:03:44Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_minaseshinji-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
