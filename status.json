@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T19:21:26+09:00",
+  "updated_at": "2026-12-02T19:31:25+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -189,7 +189,11 @@
       "display_name": "千紫万紅",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/29efe5ed-d291-429c-bee8-eca3cb5f3335-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/senshi_bankou",
-      "is_live": false
+      "is_live": true,
+      "title": "【#存在しないあなた、と私 】気になってた存在/しないあなた、と私をやってみる！ 【千紫万紅】",
+      "game_name": "The NOexistenceN of you AND me",
+      "started_at": "2026-12-02T10:26:15Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_senshi_bankou-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -337,7 +341,11 @@
       "display_name": "わぁむっぽいなにか",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e647dc61-28e6-4e76-b8bd-450c55515662-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/warm_kntr",
-      "is_live": false
+      "is_live": true,
+      "title": "【League of Legends】初心者です",
+      "game_name": "League of Legends",
+      "started_at": "2026-12-02T10:28:18Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_warm_kntr-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
