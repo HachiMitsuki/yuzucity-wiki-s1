@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T18:51:25+09:00",
+  "updated_at": "2026-12-02T19:01:25+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -229,7 +229,11 @@
       "display_name": "鈴音しのり",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/6a8b5cd7-f2a6-488f-8777-5c65f2bbdd11-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/suzune4nori",
-      "is_live": false
+      "is_live": true,
+      "title": "【SUNRISE TOWN S2 #2】今日も営業しています【緋翠 伊織】",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-12-02T10:00:14Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_suzune4nori-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -515,11 +519,7 @@
       "display_name": "たくるす",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/28ee9b13-57e0-4828-9b2c-e7b126775c20-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/takurusu8",
-      "is_live": true,
-      "title": "【 Minecraft | #ねおクラ2nd 】 #57 さて、スポーン地点が変わる前に集められるだけ... | たくるす【初見さん・コメント・ROM専大歓迎・JP/EN】",
-      "game_name": "Minecraft",
-      "started_at": "2026-12-02T07:36:56Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_takurusu8-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
