@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T18:11:23+09:00",
+  "updated_at": "2026-12-02T18:16:25+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -249,11 +249,7 @@
       "display_name": "tosshi2532",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ed91c879-ec3a-4fb5-9376-e1e6b4a42404-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/tosshi2532",
-      "is_live": true,
-      "title": "【Slime Rancher】お暇なので…",
-      "game_name": "Slime Rancher",
-      "started_at": "2026-12-02T06:38:21Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tosshi2532-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -893,7 +889,11 @@
       "display_name": "甘兎さく",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/3dee1218-6d1d-4d62-82b3-1f4eb7e00527-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/amausaku",
-      "is_live": false
+      "is_live": true,
+      "title": "【#NOVILLTOWN】こんにちわ、武器屋です#2",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-12-02T09:12:51Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_amausaku-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
