@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T21:46:37+09:00",
+  "updated_at": "2026-12-02T22:01:31+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -21,7 +21,7 @@
       "channel_url": "https://www.twitch.tv/yuzuki_pooh",
       "is_live": true,
       "title": "[VALO] 年内プラチナ行くためにpart7",
-      "game_name": "League of Legends",
+      "game_name": "VALORANT",
       "started_at": "2026-12-02T12:39:28Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yuzuki_pooh-{width}x{height}.jpg"
     },
@@ -423,7 +423,11 @@
       "display_name": "クレイジーパンダ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/3ea4c9c7-58a4-4c83-b171-14f573ce6f91-profile_image-300x300.jpeg",
       "channel_url": "https://www.twitch.tv/karagenki0011",
-      "is_live": false
+      "is_live": true,
+      "title": "【Minecraft】マイクラ人狼",
+      "game_name": "Minecraft",
+      "started_at": "2026-12-02T12:57:25Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_crazypanda_0011-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -1077,7 +1081,11 @@
       "display_name": "かけたやん",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e7b767c7-a93c-4adc-8285-6ba12768b0be-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/tayannn17",
-      "is_live": false
+      "is_live": true,
+      "title": "【NovillTown β】6日目 For Your Happiness【宇品 凛】",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-12-02T12:57:21Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tayannn17-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
