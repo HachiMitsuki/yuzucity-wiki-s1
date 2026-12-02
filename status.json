@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T01:31:25+09:00",
+  "updated_at": "2026-12-03T01:56:24+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -257,11 +257,7 @@
       "display_name": "tosshi2532",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ed91c879-ec3a-4fb5-9376-e1e6b4a42404-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/tosshi2532",
-      "is_live": true,
-      "title": "【和GTA】今日も株で生計たてます",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-02T12:08:29Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tosshi2532-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -541,11 +537,7 @@
       "display_name": "カシュケア",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/24cd7518-115d-4e44-a79d-fb4492d808a8-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/kashuker_spg",
-      "is_live": true,
-      "title": "[#NOVILLTOWN] 実は初日から居ました リリック・キュア",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-02T13:16:28Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kashuker_spg-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
