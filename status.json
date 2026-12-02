@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T22:16:32+09:00",
+  "updated_at": "2026-12-02T22:21:40+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -565,7 +565,11 @@
       "display_name": "カシュケア",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/24cd7518-115d-4e44-a79d-fb4492d808a8-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/kashuker_spg",
-      "is_live": false
+      "is_live": true,
+      "title": "[#NOVILLTOWN] 実は初日から居ました リリック・キュア",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-12-02T13:16:28Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kashuker_spg-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -643,11 +647,7 @@
       "display_name": "nabisco_ritz",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ff891d94-6a27-4f6e-9792-168a596d7a4a-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/nabisco_ritz",
-      "is_live": true,
-      "title": "【Satisfactory】人は皆、工場へと帰る【ゲーム雑談】",
-      "game_name": "Satisfactory",
-      "started_at": "2026-12-02T09:06:16Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nabisco_ritz-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -1011,7 +1011,11 @@
       "display_name": "テキーラのカイさん",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/2a57578e-4f83-40f3-b286-65f016ea6538-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/gryokan",
-      "is_live": false
+      "is_live": true,
+      "title": "GTA5 NOVILLTOWN6日目",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-12-02T13:16:31Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_gryokan-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
