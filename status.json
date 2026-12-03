@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T21:11:32+09:00",
+  "updated_at": "2026-12-03T21:21:32+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -437,7 +437,11 @@
       "display_name": "こるぅな",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e3dae5ce-b02a-4982-94a3-ce4aa72fd971-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/koruuna",
-      "is_live": false
+      "is_live": true,
+      "title": "【#VALORANT】寝起きでどこまでやれんのって",
+      "game_name": "VALORANT",
+      "started_at": "2026-12-03T12:20:33Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_koruuna-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -1063,7 +1067,11 @@
       "display_name": "六識ムイカ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/06c68d5b-931d-4919-b653-707df220edf5-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/muishiki_jp",
-      "is_live": false
+      "is_live": true,
+      "title": "NOVILLTOWN 2日目 ヨツカ視点",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-12-03T12:17:05Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_muishiki_jp-{width}x{height}.jpg"
     },
     {
       "platform": "youtube",
