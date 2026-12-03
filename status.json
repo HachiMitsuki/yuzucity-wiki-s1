@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T02:46:25+09:00",
+  "updated_at": "2026-12-04T02:51:25+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -241,11 +241,7 @@
       "display_name": "鈴音しのり",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/6a8b5cd7-f2a6-488f-8777-5c65f2bbdd11-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/suzune4nori",
-      "is_live": true,
-      "title": "【SUNRISE TOWN S2 #3】新人たちが従業員に昇格の日【緋翠 伊織】",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-03T10:00:20Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_suzune4nori-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -828,7 +824,7 @@
       "is_live": true,
       "title": "【チル配信/初見大歓迎】続・無限ヘリブースティング #day6【 #NOVILLTOWN 】#HioriRost_LIVE",
       "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-03T16:28:23Z",
+      "started_at": "2026-12-03T17:48:15Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hiori_rost-{width}x{height}.jpg"
     },
     {
