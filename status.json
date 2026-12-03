@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T01:31:24+09:00",
+  "updated_at": "2026-12-04T02:01:24+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -265,11 +265,7 @@
       "display_name": "tosshi2532",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ed91c879-ec3a-4fb5-9376-e1e6b4a42404-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/tosshi2532",
-      "is_live": true,
-      "title": "【和GTA】第３勢力との無限バトル",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-03T12:08:18Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tosshi2532-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -579,11 +575,7 @@
       "display_name": "thanatos4090",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/9c623b59-3d18-4797-82cf-42a9bbfb836b-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/thanatos4090",
-      "is_live": true,
-      "title": "【デジモンワールド2】続々ファイル島 #21",
-      "game_name": "Digimon World 2",
-      "started_at": "2026-12-03T13:24:05Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_thanatos4090-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
