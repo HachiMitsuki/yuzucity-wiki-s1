@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T02:36:24+09:00",
+  "updated_at": "2026-12-04T02:46:25+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -190,7 +190,7 @@
       "is_live": true,
       "title": "NOVILLTOWN#5 まうすかえたきーぼーども",
       "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-03T13:25:49Z",
+      "started_at": "2026-12-03T17:39:00Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_manmarquina-{width}x{height}.jpg"
     },
     {
@@ -319,11 +319,7 @@
       "display_name": "ネスタゆぅ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/b3c1eed7-6cd6-4ce3-891d-91a7c3ac3a3e-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/nestayuu59",
-      "is_live": true,
-      "title": "【おぱ鯖ARK】 実は裏でめちゃくちゃ発展してしまった",
-      "game_name": "ARK: Survival Ascended",
-      "started_at": "2026-12-03T14:32:27Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nestayuu59-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
