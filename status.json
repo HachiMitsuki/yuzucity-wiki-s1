@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T02:56:25+09:00",
+  "updated_at": "2026-12-04T03:01:24+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -271,11 +271,7 @@
       "display_name": "湊星いぐれ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/af6d5bbc-39ba-4a25-900d-0dc1ec879c86-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/i_minatoboshi",
-      "is_live": true,
-      "title": "【 #NOVILLTOWN 】7日目 本日も誕生日ぼーい【湊星いぐれ視点】 #Fivem #スト鯖",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-03T08:46:29Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_i_minatoboshi-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -485,11 +481,7 @@
       "display_name": "睦月舞綺",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/a723b58a-7e04-4613-a45e-d294299efa80-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/mutsukimaki",
-      "is_live": true,
-      "title": "【#NOVILLTOWN】らーとむります",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-03T13:55:07Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mutsukimaki-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -757,11 +749,7 @@
       "display_name": "Les_i7",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/51588f68-3aee-40b5-8ee6-fcf0d4cf23ea-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/les_i7",
-      "is_live": true,
-      "title": "【NOVILLTOWN】Day7 俺はポリだ",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-03T09:34:17Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_les_i7-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -1039,11 +1027,7 @@
       "display_name": "六識ムイカ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/06c68d5b-931d-4919-b653-707df220edf5-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/muishiki_jp",
-      "is_live": true,
-      "title": "NOVILLTOWN 2日目 ヨツカ視点",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-03T12:17:05Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_muishiki_jp-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "youtube",
