@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T20:36:30+09:00",
+  "updated_at": "2026-12-03T20:51:31+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -193,11 +193,7 @@
       "display_name": "千紫万紅",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/29efe5ed-d291-429c-bee8-eca3cb5f3335-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/senshi_bankou",
-      "is_live": true,
-      "title": "【#存在しないあなたと私 】気になってた存在/しないあなた、と私エンド回収！ 【千紫万紅】",
-      "game_name": "The NOexistenceN of you AND me",
-      "started_at": "2026-12-03T10:00:09Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_senshi_bankou-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -365,11 +361,7 @@
       "display_name": "よっしー_チャンネル",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/3bf06365-99cb-410c-aedd-d1a243de45b6-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/channel_yoshi",
-      "is_live": true,
-      "title": "【Phasmophobia】#3 飲酒ソロでお化け判別！",
-      "game_name": "Phasmophobia",
-      "started_at": "2026-12-03T09:31:49Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_channel_yoshi-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -889,7 +881,11 @@
       "display_name": "よしぴっ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/7b9c5af6-d883-4dc7-ab8a-43d850e3af51-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/arx_yo4pi",
-      "is_live": false
+      "is_live": true,
+      "title": "【VALORANT】女の子限定参加◎スイフトでりりのお友達作るぞ",
+      "game_name": "VALORANT",
+      "started_at": "2026-12-03T11:48:31Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_arx_yo4pi-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
