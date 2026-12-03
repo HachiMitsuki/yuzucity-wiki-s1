@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T19:01:29+09:00",
+  "updated_at": "2026-12-03T19:21:27+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -479,7 +479,11 @@
       "display_name": "黒夏クロ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/da704d4c-c97d-4a2b-bd3a-91dbbfd451d7-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/kuronatu_3367",
-      "is_live": false
+      "is_live": true,
+      "title": "【LV.16】ついに会社でぶちぎれちゃった話",
+      "game_name": "Escape from Tarkov",
+      "started_at": "2026-12-03T10:17:22Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kuronatu_3367-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -754,7 +758,7 @@
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/51588f68-3aee-40b5-8ee6-fcf0d4cf23ea-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/les_i7",
       "is_live": true,
-      "title": "【NOVILLTOWN】Day7 俺はポリだ",
+      "title": "【NOVILLTOWN→Sunrise】Day7 俺はポリだ",
       "game_name": "Grand Theft Auto V",
       "started_at": "2026-12-03T09:34:17Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_les_i7-{width}x{height}.jpg"
