@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T01:21:25+09:00",
+  "updated_at": "2026-12-05T01:46:24+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -205,11 +205,7 @@
       "display_name": "千紫万紅",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/29efe5ed-d291-429c-bee8-eca3cb5f3335-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/senshi_bankou",
-      "is_live": true,
-      "title": "【#天穂のサクナヒメ 】久しぶりにサクナヒメでお米作りを頑張りたい！＃１ 【千紫万紅】",
-      "game_name": "",
-      "started_at": "2026-12-04T10:27:15Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_senshi_bankou-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -574,7 +570,7 @@
       "is_live": true,
       "title": "【ストグラFV Casual】 Day 146 未定 #ストグラFV_CASUAL",
       "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-04T13:55:42Z",
+      "started_at": "2026-12-04T16:29:07Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_thanatos4090-{width}x{height}.jpg"
     },
     {
