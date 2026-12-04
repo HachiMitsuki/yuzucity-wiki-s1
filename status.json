@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T22:56:32+09:00",
+  "updated_at": "2026-12-04T23:06:30+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -357,11 +357,7 @@
       "display_name": "空凪紫雨",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/fbe6e87f-adf1-47af-b368-1609dcf473d1-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/soranagishigure",
-      "is_live": true,
-      "title": "FiveM MioPD これからFiveM配信はMioがメイン",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-04T12:41:52Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_soranagishiu-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -1063,7 +1059,11 @@
       "display_name": "酒白ﾚｲ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/0944bc5c-b13d-4b0c-b353-015692e9d252-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/sakeshiro_rei",
-      "is_live": false
+      "is_live": true,
+      "title": "【飲酒】金曜‼金曜！",
+      "game_name": "VALORANT",
+      "started_at": "2026-12-04T14:01:03Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakeshiro_rei-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
