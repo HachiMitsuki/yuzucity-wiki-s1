@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T14:56:23+09:00",
+  "updated_at": "2026-12-04T15:16:23+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -387,11 +387,7 @@
       "display_name": "クレイジーパンダ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/3ea4c9c7-58a4-4c83-b171-14f573ce6f91-profile_image-300x300.jpeg",
       "channel_url": "https://www.twitch.tv/karagenki0011",
-      "is_live": true,
-      "title": "【DQM4】やっていこうか…",
-      "game_name": "DRAGON QUEST MONSTERS: The Withered World",
-      "started_at": "2026-12-04T01:27:15Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_crazypanda_0011-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -1024,8 +1020,8 @@
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/06c68d5b-931d-4919-b653-707df220edf5-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/muishiki_jp",
       "is_live": true,
-      "title": "ハイゲ見に行った感想話ながら一緒にゲームしてくれる人を釣る()",
-      "game_name": "ARKNIGHTS: ENDFIELD",
+      "title": "APEXランク wish シロさん＆kashuさん",
+      "game_name": "Apex Legends",
       "started_at": "2026-12-04T05:10:22Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_muishiki_jp-{width}x{height}.jpg"
     },
