@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T23:26:30+09:00",
+  "updated_at": "2026-12-04T23:51:27+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -47,11 +47,7 @@
       "display_name": "酒月きゃん",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/69ee40cb-4092-4840-a108-7af3558a9628-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/sakazuki_kyan",
-      "is_live": true,
-      "title": "【ドラクエ10】#1 アストルティアにこんにちは",
-      "game_name": "Dragon Quest X: Mezameshi Itsutsu no Shuzoku Online",
-      "started_at": "2026-12-04T10:44:24Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakazuki_kyan-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -866,7 +862,7 @@
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/61c5e1cf-f6fd-4e75-9ca0-99c9c7c3e4df-profile_image-300x300.jpeg",
       "channel_url": "https://www.twitch.tv/hiori_rost",
       "is_live": true,
-      "title": "【参加◎/初見大歓迎】一応Apex配信者【Apex Legends】#HioriRost_LIVE",
+      "title": "【参加◎/初見大歓迎】初キーマウ一応Apex配信者【Apex Legends】#HioriRost_LIVE",
       "game_name": "Apex Legends",
       "started_at": "2026-12-04T14:09:46Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hiori_rost-{width}x{height}.jpg"
