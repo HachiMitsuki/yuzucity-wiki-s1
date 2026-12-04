@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T14:06:21+09:00",
+  "updated_at": "2026-12-04T14:11:22+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -1019,7 +1019,11 @@
       "display_name": "六識ムイカ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/06c68d5b-931d-4919-b653-707df220edf5-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/muishiki_jp",
-      "is_live": false
+      "is_live": true,
+      "title": "ハイゲ見に行った感想話ながら一緒にゲームしてくれる人を釣る()",
+      "game_name": "ARKNIGHTS: ENDFIELD",
+      "started_at": "2026-12-04T05:10:22Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_muishiki_jp-{width}x{height}.jpg"
     },
     {
       "platform": "youtube",
