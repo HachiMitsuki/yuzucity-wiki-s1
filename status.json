@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T21:21:31+09:00",
+  "updated_at": "2026-12-04T21:26:32+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -265,7 +265,11 @@
       "display_name": "tosshi2532",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ed91c879-ec3a-4fb5-9376-e1e6b4a42404-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/tosshi2532",
-      "is_live": false
+      "is_live": true,
+      "title": "【和GTA】第３勢力に負けてやるもんか！",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-12-04T12:23:47Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tosshi2532-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
