@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T22:41:30+09:00",
+  "updated_at": "2026-12-04T22:46:31+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -407,11 +407,7 @@
       "display_name": "live_zer0",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/6e4d821e-d3fb-4538-ab7d-db54c2bf8f04-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/live_zer0",
-      "is_live": true,
-      "title": "VALORANT アセに戻りたい！",
-      "game_name": "VALORANT",
-      "started_at": "2026-12-04T11:38:13Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_live_zer0-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -595,11 +591,7 @@
       "display_name": "thanatos4090",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/9c623b59-3d18-4797-82cf-42a9bbfb836b-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/thanatos4090",
-      "is_live": true,
-      "title": "【ストグラFV Casual】 Day 146 未定 #ストグラFV_CASUAL",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-04T13:37:06Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_thanatos4090-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -841,7 +833,11 @@
       "display_name": "もみじるな",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/a1421fa9-f6b6-4e86-b9c4-b7b7978db81b-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/lunamomizi",
-      "is_live": false
+      "is_live": true,
+      "title": "【#WARDOGS】久しぶりに帰ろうぜ戦場に【雑コラボ】",
+      "game_name": "WARDOGS",
+      "started_at": "2026-12-04T13:44:11Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lunamomizi-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
