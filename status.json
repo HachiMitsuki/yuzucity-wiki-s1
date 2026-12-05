@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T21:11:33+09:00",
+  "updated_at": "2026-12-05T21:41:32+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -1091,7 +1091,11 @@
       "display_name": "六識ムイカ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/06c68d5b-931d-4919-b653-707df220edf5-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/muishiki_jp",
-      "is_live": false
+      "is_live": true,
+      "title": "YUZUEMSマイクラ【鉄千】",
+      "game_name": "Minecraft",
+      "started_at": "2026-12-05T12:40:39Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_muishiki_jp-{width}x{height}.jpg"
     },
     {
       "platform": "youtube",
