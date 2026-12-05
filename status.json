@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T22:56:31+09:00",
+  "updated_at": "2026-12-05T23:01:35+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -767,7 +767,11 @@
       "display_name": "ラムダーク",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/1fc33f26-a838-4eb8-9927-0885b58f921c-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/rumd4rk_ttv",
-      "is_live": false
+      "is_live": true,
+      "title": "【SOLO】すいません迷惑かけます",
+      "game_name": "VALORANT",
+      "started_at": "2026-12-05T13:59:41Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rumd4rk_ttv-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -1110,7 +1114,7 @@
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/28aa02ec-5a88-40a5-82e3-4ea0ab6abe57-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/minaseshinji",
       "is_live": true,
-      "title": "【バイオハザード：RE2】２から全部する！ホラゲ苦手のビビリがするバイオスタート！ #4",
+      "title": "【バイオハザード:RE2】２から全部する！ホラゲ苦手のビビリがするバイオスタート！ #4",
       "game_name": "Resident Evil 2",
       "started_at": "2026-12-05T13:54:06Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_minaseshinji-{width}x{height}.jpg"
