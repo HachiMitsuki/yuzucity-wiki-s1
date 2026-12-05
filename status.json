@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T00:21:29+09:00",
+  "updated_at": "2026-12-06T00:26:29+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -249,7 +249,11 @@
       "display_name": "鈴音しのり",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/6a8b5cd7-f2a6-488f-8777-5c65f2bbdd11-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/suzune4nori",
-      "is_live": false
+      "is_live": true,
+      "title": "【SUNRISE TOWN S2 #5】いろいろな準備しないと【緋翠 伊織】",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-12-05T15:24:23Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_suzune4nori-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -1025,11 +1029,7 @@
       "display_name": "せつかだよぉ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/c2e1ab5d-9204-492d-953a-52e3fa071177-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/setukaimaboku",
-      "is_live": true,
-      "title": "YuzuEMSで鉄千やんぞこらぁ",
-      "game_name": "Minecraft",
-      "started_at": "2026-12-05T12:04:31Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_setukaimaboku-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -1039,7 +1039,11 @@
       "display_name": "夢ヶ咲よう",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/9e22c5c8-b2cb-4f21-8c8d-bbd0a70875af-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/yumegasaki_vt",
-      "is_live": false
+      "is_live": true,
+      "title": "【 #GTA 】寒すぎて布団から出れない day8 月城よう視点 #NOVILLTOWN",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-12-05T15:23:27Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yumegasaki_vt-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
