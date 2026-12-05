@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T02:21:27+09:00",
+  "updated_at": "2026-12-06T02:26:26+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -103,11 +103,7 @@
       "display_name": "雷音雅",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/8e587a73-dcde-46e7-aab6-4611fcede0db-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/raionmiyabi",
-      "is_live": true,
-      "title": "【#エンドフィールド  】工業の時間だっ！！【#vtuber /雷音雅】【#雑談配信 】",
-      "game_name": "ARKNIGHTS: ENDFIELD",
-      "started_at": "2026-12-05T11:38:58Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_raionmiyabi-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -591,11 +587,7 @@
       "display_name": "thanatos4090",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/9c623b59-3d18-4797-82cf-42a9bbfb836b-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/thanatos4090",
-      "is_live": true,
-      "title": "【Twilight City】Day 26 チル  #TwilightCity #トワグラ",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-05T14:47:04Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_thanatos4090-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
