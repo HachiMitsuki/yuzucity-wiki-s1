@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T23:56:31+09:00",
+  "updated_at": "2026-12-06T00:21:29+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -577,7 +577,7 @@
       "channel_url": "https://www.twitch.tv/ponchan15",
       "is_live": true,
       "title": "個人医生活! #NOVILLTOWN",
-      "game_name": "Grand Theft Auto VI",
+      "game_name": "Grand Theft Auto V",
       "started_at": "2026-12-05T13:21:40Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ponchan15-{width}x{height}.jpg"
     },
@@ -997,7 +997,11 @@
       "display_name": "還路くがな",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/7d942085-c1a9-41e8-a2d0-58387befded2-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/kugana00",
-      "is_live": false
+      "is_live": true,
+      "title": "【Minecraft】EMSで鉄千！途中参加組",
+      "game_name": "Minecraft",
+      "started_at": "2026-12-05T15:17:11Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kugana00-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
