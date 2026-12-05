@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T01:26:29+09:00",
+  "updated_at": "2026-12-06T01:31:28+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -19,11 +19,7 @@
       "display_name": "柚稀ぷー",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/a23ac480-cb79-4ee4-abd7-6e84d669fa86-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/yuzuki_pooh",
-      "is_live": true,
-      "title": "[VALO] 年内プラチナに行くためにpart9 w/猫凪 大河",
-      "game_name": "VALORANT",
-      "started_at": "2026-12-05T12:57:39Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yuzuki_pooh-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
