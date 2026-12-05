@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T20:16:31+09:00",
+  "updated_at": "2026-12-05T20:21:31+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -629,7 +629,11 @@
       "display_name": "shoo_go",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/7befca59-e7dd-4df5-9b76-5f96a3c3f5b8-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/shoo_go",
-      "is_live": false
+      "is_live": true,
+      "title": "【TFT】またまたやってくよん！！",
+      "game_name": "Teamfight Tactics",
+      "started_at": "2026-12-05T11:18:19Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_shoo_go-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
