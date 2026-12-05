@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T17:06:23+09:00",
+  "updated_at": "2026-12-05T17:26:24+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -467,7 +467,11 @@
       "display_name": "黒夏クロ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/da704d4c-c97d-4a2b-bd3a-91dbbfd451d7-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/kuronatu_3367",
-      "is_live": false
+      "is_live": true,
+      "title": "【LV.16】ひたすらタスク、装備は強奪",
+      "game_name": "Escape from Tarkov",
+      "started_at": "2026-12-05T08:21:02Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kuronatu_3367-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
