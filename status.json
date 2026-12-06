@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T02:01:24+09:00",
+  "updated_at": "2026-12-07T02:06:24+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -587,11 +587,7 @@
       "display_name": "thanatos4090",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/9c623b59-3d18-4797-82cf-42a9bbfb836b-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/thanatos4090",
-      "is_live": true,
-      "title": "【デジモンワールド2】短めかも #22",
-      "game_name": "Digimon World 2",
-      "started_at": "2026-12-06T14:49:30Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_thanatos4090-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -1023,11 +1019,7 @@
       "display_name": "氷見谷シロ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/073b3472-5277-43a9-b46f-133944f47007-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/himiya_shiro",
-      "is_live": true,
-      "title": "【#和GTA】停電したって！【氷見谷しろ/新人Vtuber】",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-06T12:39:26Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_himiya_shiro-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
