@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T15:26:26+09:00",
+  "updated_at": "2026-12-06T15:56:24+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -69,11 +69,7 @@
       "display_name": "rukimafu",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/b810b381-0164-4158-a2a3-9a7eff9c6a39-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/rukimafu",
-      "is_live": true,
-      "title": "【LoL】おはまふ～朝活SoloQするよ～",
-      "game_name": "League of Legends",
-      "started_at": "2026-12-06T00:32:00Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rukimafu-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -327,7 +323,11 @@
       "display_name": "甘生ゑび",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/53c97d45-a04c-4c31-8ba6-946ad0939fc3-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/ebi_tabetayo",
-      "is_live": false
+      "is_live": true,
+      "title": "【#歌枠 】伝説の以下略",
+      "game_name": "Just Chatting",
+      "started_at": "2026-12-06T06:51:55Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ebi_tabetayo-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
