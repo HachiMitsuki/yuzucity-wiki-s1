@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T22:01:29+09:00",
+  "updated_at": "2026-12-06T22:06:29+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -549,7 +549,11 @@
       "display_name": "水嶺さめ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/38396cb4-476d-4114-8213-9397dba03f9a-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/samebxs",
-      "is_live": false
+      "is_live": true,
+      "title": "【#NOVILLTOWN 】D帰りです。／月城さめ 支店",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-12-06T13:05:24Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_samebxs-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -1091,7 +1095,11 @@
       "display_name": "六識ムイカ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/06c68d5b-931d-4919-b653-707df220edf5-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/muishiki_jp",
-      "is_live": false
+      "is_live": true,
+      "title": "NOVILL TOWN 三日目 ヨツカ視点",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-12-06T13:02:35Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_muishiki_jp-{width}x{height}.jpg"
     },
     {
       "platform": "youtube",
