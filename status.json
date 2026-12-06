@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T17:21:28+09:00",
+  "updated_at": "2026-12-06T17:51:26+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -471,7 +471,11 @@
       "display_name": "黒夏クロ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/da704d4c-c97d-4a2b-bd3a-91dbbfd451d7-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/kuronatu_3367",
-      "is_live": false
+      "is_live": true,
+      "title": "【DQM4】ドラスラ軍団を造るんだ",
+      "game_name": "DRAGON QUEST MONSTERS: The Withered World",
+      "started_at": "2026-12-06T08:50:40Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kuronatu_3367-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
