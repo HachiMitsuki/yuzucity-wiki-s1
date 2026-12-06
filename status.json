@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T03:06:23+09:00",
+  "updated_at": "2026-12-07T03:16:23+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -587,7 +587,11 @@
       "display_name": "nabisco_ritz",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ff891d94-6a27-4f6e-9792-168a596d7a4a-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/nabisco_ritz",
-      "is_live": false
+      "is_live": true,
+      "title": "【Satisfactory】眠れないので中途半端な工場を手直しする【ゲーム雑談】",
+      "game_name": "Satisfactory",
+      "started_at": "2026-12-06T18:15:41Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nabisco_ritz-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -927,11 +931,7 @@
       "display_name": "テキーラのカイさん",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/2a57578e-4f83-40f3-b286-65f016ea6538-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/gryokan",
-      "is_live": true,
-      "title": "GTA５ Sunrise Town6日目",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-06T13:58:19Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_gryokan-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
