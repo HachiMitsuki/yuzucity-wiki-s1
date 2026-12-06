@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T02:16:23+09:00",
+  "updated_at": "2026-12-07T02:31:23+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -517,11 +517,7 @@
       "display_name": "水嶺さめ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/38396cb4-476d-4114-8213-9397dba03f9a-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/samebxs",
-      "is_live": true,
-      "title": "【#NOVILLTOWN 】D帰りです。／月城さめ 支店",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-06T13:05:24Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_samebxs-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -555,11 +551,7 @@
       "display_name": "ぽんちゃんだよぉ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/4dc189b5-2916-47cf-bfd2-a3dfdef981e8-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/ponchan15",
-      "is_live": true,
-      "title": "個人医生活! #NOVILLTOWN",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-06T12:19:43Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ponchan15-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
