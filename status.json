@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T23:46:26+09:00",
+  "updated_at": "2026-12-07T23:51:27+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -331,11 +331,7 @@
       "display_name": "十一月祐",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/63b9049d-13bc-4fa2-b1b5-f202d74e8924-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/totsugi_yu",
-      "is_live": true,
-      "title": "【ROBRUN】2日目いくどいくど w/mebi",
-      "game_name": "ROB RUN",
-      "started_at": "2026-12-07T13:24:06Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_totsugi_yu-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -483,7 +479,11 @@
       "display_name": "はまりんさん",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/b26b567e-06c1-41eb-83f6-fb7d0bd3e9fd-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/ohigames14",
-      "is_live": false
+      "is_live": true,
+      "title": "【しーじときどきばろ。】せんせぇ！！！うまく…なりたいっす....もりログから配信！！",
+      "game_name": "Rainbow Six Siege",
+      "started_at": "2026-12-07T14:48:28Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ohigames14-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
