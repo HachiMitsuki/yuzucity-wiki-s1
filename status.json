@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T00:46:25+09:00",
+  "updated_at": "2026-12-08T00:56:25+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -198,7 +198,7 @@
       "is_live": true,
       "title": "NOVILL＃7 俺はただまったりしたいだけ",
       "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-07T14:16:23Z",
+      "started_at": "2026-12-07T15:55:09Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_manmarquina-{width}x{height}.jpg"
     },
     {
@@ -869,11 +869,7 @@
       "display_name": "氷折ロスト",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/61c5e1cf-f6fd-4e75-9ca0-99c9c7c3e4df-profile_image-300x300.jpeg",
       "channel_url": "https://www.twitch.tv/hiori_rost",
-      "is_live": true,
-      "title": "【チル配信/初見大歓迎】なんかインフレ進んでてついてけない #day7【 #NOVILLTOWN 】#HioriRost_LIVE",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-07T12:12:03Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hiori_rost-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -1066,8 +1062,8 @@
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e7b767c7-a93c-4adc-8285-6ba12768b0be-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/tayannn17",
       "is_live": true,
-      "title": "【VALORANT】昇格してレイさんをぶん殴ります",
-      "game_name": "VALORANT",
+      "title": "【NovillTown】9日目 おふざけディ【宇品凛】",
+      "game_name": "Grand Theft Auto V",
       "started_at": "2026-12-07T12:54:29Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tayannn17-{width}x{height}.jpg"
     },
