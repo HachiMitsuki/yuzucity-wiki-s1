@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T13:11:22+09:00",
+  "updated_at": "2026-12-07T13:51:23+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -967,7 +967,11 @@
       "display_name": "氷見谷シロ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/073b3472-5277-43a9-b46f-133944f47007-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/himiya_shiro",
-      "is_live": false
+      "is_live": true,
+      "title": "【#apex】バトルパス終わってないって！【氷見谷しろ/新人Vtuber】",
+      "game_name": "Apex Legends",
+      "started_at": "2026-12-07T04:47:09Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_himiya_shiro-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
