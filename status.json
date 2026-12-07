@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T21:31:32+09:00",
+  "updated_at": "2026-12-07T21:46:33+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -1063,7 +1063,11 @@
       "display_name": "酒白ﾚｲ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/0944bc5c-b13d-4b0c-b353-015692e9d252-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/sakeshiro_rei",
-      "is_live": false
+      "is_live": true,
+      "title": "【飲酒】負けがこんできた",
+      "game_name": "VALORANT",
+      "started_at": "2026-12-07T12:42:57Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakeshiro_rei-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -1083,7 +1087,11 @@
       "display_name": "六識ムイカ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/06c68d5b-931d-4919-b653-707df220edf5-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/muishiki_jp",
-      "is_live": false
+      "is_live": true,
+      "title": "NOVILL TOWN 4日目 ヨツカ視点 今日は裏作業してるかも",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-12-07T12:45:38Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_muishiki_jp-{width}x{height}.jpg"
     },
     {
       "platform": "youtube",
