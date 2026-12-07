@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T21:46:33+09:00",
+  "updated_at": "2026-12-07T21:56:36+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -499,11 +499,7 @@
       "display_name": "黒夏クロ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/da704d4c-c97d-4a2b-bd3a-91dbbfd451d7-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/kuronatu_3367",
-      "is_live": true,
-      "title": "【DQM4】タイボク地方から！！配合に没頭する",
-      "game_name": "DRAGON QUEST MONSTERS: The Withered World",
-      "started_at": "2026-12-07T09:34:16Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kuronatu_3367-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -523,7 +519,11 @@
       "display_name": "うぃんたです",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ce86d022-1a8d-4907-a62c-270f40730725-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/imwint4r",
-      "is_live": false
+      "is_live": true,
+      "title": "【NOVILLTOWN】5日目も犯罪者です。p2",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-12-07T12:54:40Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_imwint4r-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -788,7 +788,7 @@
       "is_live": true,
       "title": "【NOVILLTOWN】Day10 とりあえず楽しむべ",
       "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-07T10:45:27Z",
+      "started_at": "2026-12-07T12:53:49Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_les_i7-{width}x{height}.jpg"
     },
     {
@@ -921,7 +921,11 @@
       "display_name": "よしぴっ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/7b9c5af6-d883-4dc7-ab8a-43d850e3af51-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/arx_yo4pi",
-      "is_live": false
+      "is_live": true,
+      "title": "【BOMBANANA!】w/@zozo_orca @usagi_nito",
+      "game_name": "BOMBANANA!",
+      "started_at": "2026-12-07T12:55:50Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_arx_yo4pi-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -1053,7 +1057,11 @@
       "display_name": "かけたやん",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e7b767c7-a93c-4adc-8285-6ba12768b0be-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/tayannn17",
-      "is_live": false
+      "is_live": true,
+      "title": "【VALORANT】昇格してレイさんをぶん殴ります",
+      "game_name": "VALORANT",
+      "started_at": "2026-12-07T12:54:29Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tayannn17-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
