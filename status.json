@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T17:46:25+09:00",
+  "updated_at": "2026-12-07T18:06:24+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -348,7 +348,7 @@
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/fee201a0-1646-49a1-8844-832f04474392-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/nekohayukemuri",
       "is_live": true,
-      "title": "久々配信でVALORANT【20歳酒ヤニパチ好きお姉さん】",
+      "title": "久々配信で飲酒VALORANT【20歳酒ヤニパチ好きお姉さん】",
       "game_name": "VALORANT",
       "started_at": "2026-12-07T08:12:19Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nekohayukemuri-{width}x{height}.jpg"
@@ -371,7 +371,11 @@
       "display_name": "live_zer0",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/6e4d821e-d3fb-4538-ab7d-db54c2bf8f04-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/live_zer0",
-      "is_live": false
+      "is_live": true,
+      "title": "Rust かまへんでRustⅡ Day2 PvP開幕！",
+      "game_name": "Rust",
+      "started_at": "2026-12-07T09:01:48Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_live_zer0-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -927,7 +931,11 @@
       "display_name": "aoto_hiiragi",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/a7a6c003-30ed-4a6e-91c3-896dcd6bf304-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/aoto_hiiragi",
-      "is_live": false
+      "is_live": true,
+      "title": "久々のRUSTめっちゃ楽しむ2日目【ぴょぼてんのかまへんでRUSTⅡ】",
+      "game_name": "Rust",
+      "started_at": "2026-12-07T09:01:40Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aoto_hiiragi-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
