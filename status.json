@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T23:31:31+09:00",
+  "updated_at": "2026-12-08T23:36:31+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -843,11 +843,7 @@
       "display_name": "みどりはら",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/b0c1c88a-ecc6-46c1-95e4-52efe6cedd0c-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/midorihara_ttv",
-      "is_live": true,
-      "title": "【NOVILL TOWN】#5",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-08T10:51:28Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_midorihara_ttv-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -975,11 +971,7 @@
       "display_name": "エスカブイ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/dd0b99e8-df1f-4ff6-a221-5f5c43ab932a-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/esukanoo",
-      "is_live": true,
-      "title": "REPOコラボ 大人数",
-      "game_name": "R.E.P.O.",
-      "started_at": "2026-12-08T12:00:02Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_esukanoo-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
