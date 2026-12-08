@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T00:46:32+09:00",
+  "updated_at": "2026-12-09T01:01:26+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -587,11 +587,7 @@
       "display_name": "thanatos4090",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/9c623b59-3d18-4797-82cf-42a9bbfb836b-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/thanatos4090",
-      "is_live": true,
-      "title": "【Twilight City】Day 27 ちょい金貯め #TwilightCity #トワグラ",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-08T14:11:28Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_thanatos4090-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -635,11 +631,7 @@
       "display_name": "nabisco_ritz",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ff891d94-6a27-4f6e-9792-168a596d7a4a-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/nabisco_ritz",
-      "is_live": true,
-      "title": "【Satisfactory】納品物を作りながら探索【ゲーム雑談】",
-      "game_name": "Satisfactory",
-      "started_at": "2026-12-08T14:01:38Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nabisco_ritz-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -1065,7 +1057,7 @@
       "channel_url": "https://www.twitch.tv/sakeshiro_rei",
       "is_live": true,
       "title": "【飲酒】やるゲームが減ってきた",
-      "game_name": "League of Legends",
+      "game_name": "VALORANT",
       "started_at": "2026-12-08T12:48:31Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakeshiro_rei-{width}x{height}.jpg"
     },
