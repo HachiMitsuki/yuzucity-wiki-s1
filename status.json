@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T17:06:28+09:00",
+  "updated_at": "2026-12-08T17:11:29+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -73,11 +73,7 @@
       "display_name": "rukimafu",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/b810b381-0164-4158-a2a3-9a7eff9c6a39-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/rukimafu",
-      "is_live": true,
-      "title": "【VALORANT】お誘いしてもらったのでフルパコンペ",
-      "game_name": "VALORANT",
-      "started_at": "2026-12-08T05:12:58Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rukimafu-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -745,7 +741,11 @@
       "display_name": "Les_i7",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/51588f68-3aee-40b5-8ee6-fcf0d4cf23ea-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/les_i7",
-      "is_live": false
+      "is_live": true,
+      "title": "【NOVILLTOWN】Day11 とりあえず楽しむべ",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-12-08T08:07:31Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_les_i7-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -925,11 +925,7 @@
       "display_name": "還路くがな",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/7d942085-c1a9-41e8-a2d0-58387befded2-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/kugana00",
-      "is_live": true,
-      "title": "【VALO】珍しいメンバーで遊びます w/白狼うるふ、天宮颯音、雪城慧莉、るきまふ",
-      "game_name": "VALORANT",
-      "started_at": "2026-12-08T05:04:52Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kugana00-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
