@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T12:11:23+09:00",
+  "updated_at": "2026-12-08T12:16:26+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -249,7 +249,11 @@
       "display_name": "tosshi2532",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ed91c879-ec3a-4fb5-9376-e1e6b4a42404-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/tosshi2532",
-      "is_live": false
+      "is_live": true,
+      "title": "【OW】限界まで",
+      "game_name": "Overwatch",
+      "started_at": "2026-12-08T03:12:57Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tosshi2532-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -710,7 +714,7 @@
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/6470347a-82af-4be9-b831-934bddd4cb11-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/veryiplu",
       "is_live": true,
-      "title": "明日が休みのひと～～～！！！",
+      "title": "シルバーに落ちたくない女たち natsuaimtwitch",
       "game_name": "VALORANT",
       "started_at": "2026-12-08T03:08:57Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_veryiplu-{width}x{height}.jpg"
