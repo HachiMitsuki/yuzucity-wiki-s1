@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T23:06:33+09:00",
+  "updated_at": "2026-12-08T23:11:30+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -995,11 +995,7 @@
       "display_name": "aoto_hiiragi",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/a7a6c003-30ed-4a6e-91c3-896dcd6bf304-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/aoto_hiiragi",
-      "is_live": true,
-      "title": "久々のRUSTめっちゃ楽しむ2日目【ぴょぼてんのかまへんでRUSTⅡ】",
-      "game_name": "Rust",
-      "started_at": "2026-12-08T10:56:56Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aoto_hiiragi-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
