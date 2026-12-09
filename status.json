@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T02:31:25+09:00",
+  "updated_at": "2026-12-10T02:46:24+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -431,11 +431,7 @@
       "display_name": "はまりんさん",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/b26b567e-06c1-41eb-83f6-fb7d0bd3e9fd-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/ohigames14",
-      "is_live": true,
-      "title": "【しーじ。】オーナーが髪切ったらしいからおれは顔出す(?)もりログから配信！！",
-      "game_name": "Rainbow Six Siege",
-      "started_at": "2026-12-09T15:04:27Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ohigames14-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -567,11 +563,7 @@
       "display_name": "thanatos4090",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/9c623b59-3d18-4797-82cf-42a9bbfb836b-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/thanatos4090",
-      "is_live": true,
-      "title": "【デジモンワールド2】また育成 #23",
-      "game_name": "Digimon World 2",
-      "started_at": "2026-12-09T13:39:30Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_thanatos4090-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
