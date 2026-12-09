@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T17:11:28+09:00",
+  "updated_at": "2026-12-09T17:46:26+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -249,11 +249,7 @@
       "display_name": "tosshi2532",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ed91c879-ec3a-4fb5-9376-e1e6b4a42404-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/tosshi2532",
-      "is_live": true,
-      "title": "【ow】バトルパス新シーズンきたー",
-      "game_name": "Overwatch",
-      "started_at": "2026-12-09T07:13:17Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tosshi2532-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -566,8 +562,8 @@
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/315a84fd-90c1-4dd8-8a98-7362cf5de213-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/inukuma_ryou",
       "is_live": true,
-      "title": "【 #APEX 】ちょっとだけする 【#個人V #Vtuber 】",
-      "game_name": "Apex Legends",
+      "title": "【 #スタレ 】APEX→デイリー 【#個人V #Vtuber 】",
+      "game_name": "Honkai: Star Rail",
       "started_at": "2026-12-09T06:56:16Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_inukuma_ryou-{width}x{height}.jpg"
     },
