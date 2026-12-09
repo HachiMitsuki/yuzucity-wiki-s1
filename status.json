@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T01:16:26+09:00",
+  "updated_at": "2026-12-10T01:31:26+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -177,11 +177,7 @@
       "display_name": "御蔵かなた",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/78fe7931-a8e3-4f35-b97f-670f7ca72665-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/ockanata",
-      "is_live": true,
-      "title": "インクリメンタルゲーム集め",
-      "game_name": "SCRAPSCRAP",
-      "started_at": "2026-12-09T11:16:07Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ockanata-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -854,7 +850,7 @@
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/61c5e1cf-f6fd-4e75-9ca0-99c9c7c3e4df-profile_image-300x300.jpeg",
       "channel_url": "https://www.twitch.tv/hiori_rost",
       "is_live": true,
-      "title": "【チル配信/初見大歓迎】ヘリブースティング最高ランクまでいけねえよ #day8【 #NOVILLTOWN 】#HioriRost_LIVE",
+      "title": "【チル配信/初見大歓迎】せめてB帯には #day9【 #NOVILLTOWN 】#HioriRost_LIVE",
       "game_name": "Grand Theft Auto V",
       "started_at": "2026-12-09T14:08:46Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hiori_rost-{width}x{height}.jpg"
