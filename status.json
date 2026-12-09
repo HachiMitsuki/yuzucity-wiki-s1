@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T01:01:27+09:00",
+  "updated_at": "2026-12-10T01:06:27+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -9,11 +9,7 @@
       "display_name": "Ryusaki_twitch",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/2cf1de48-d45d-4d7c-86f8-26f066b56039-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/ryusaki_twitch",
-      "is_live": true,
-      "title": "かまへんでRust DAY:4【龍咲】【#Rust 】",
-      "game_name": "Rust",
-      "started_at": "2026-12-09T12:15:58Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ryusaki_twitch-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -1071,11 +1067,7 @@
       "display_name": "酒白ﾚｲ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/0944bc5c-b13d-4b0c-b353-015692e9d252-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/sakeshiro_rei",
-      "is_live": true,
-      "title": "【飲酒】また変なゲームしてる",
-      "game_name": "PlateUp!",
-      "started_at": "2026-12-09T13:09:12Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakeshiro_rei-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
