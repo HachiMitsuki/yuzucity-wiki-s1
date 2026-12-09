@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T23:46:30+09:00",
+  "updated_at": "2026-12-10T00:06:29+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -54,8 +54,8 @@
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/459c6aa1-2ad3-482c-b417-2dfc29e03d68-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/frcl_orito",
       "is_live": true,
-      "title": "酔った男の雑談なんて需要はない。わかってる。",
-      "game_name": "Just Chatting",
+      "title": "酔ってるから今こそやるショットトリック←酔った男の雑談なんて需要はない。わかってる。",
+      "game_name": "Drunken Goddess Reflux",
       "started_at": "2026-12-09T14:26:21Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_frcl_orito-{width}x{height}.jpg"
     },
@@ -455,7 +455,11 @@
       "display_name": "はまりんさん",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/b26b567e-06c1-41eb-83f6-fb7d0bd3e9fd-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/ohigames14",
-      "is_live": false
+      "is_live": true,
+      "title": "【しーじ。】オーナーが髪切ったらしいからおれは顔出す(?)もりログから配信！！",
+      "game_name": "Rainbow Six Siege",
+      "started_at": "2026-12-09T15:04:27Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ohigames14-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -930,8 +934,8 @@
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/7b9c5af6-d883-4dc7-ab8a-43d850e3af51-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/arx_yo4pi",
       "is_live": true,
-      "title": "【VALORANT】w/ノギ",
-      "game_name": "VALORANT",
+      "title": "【APEX】w/zozo",
+      "game_name": "Apex Legends",
       "started_at": "2026-12-09T12:48:16Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_arx_yo4pi-{width}x{height}.jpg"
     },
