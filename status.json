@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T22:21:32+09:00",
+  "updated_at": "2026-12-09T22:36:33+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -206,7 +206,7 @@
       "is_live": true,
       "title": "NOVILL＃8 後方腕組おじさん",
       "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-09T12:02:41Z",
+      "started_at": "2026-12-09T13:30:04Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_manmarquina-{width}x{height}.jpg"
     },
     {
@@ -1061,7 +1061,11 @@
       "display_name": "かけたやん",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e7b767c7-a93c-4adc-8285-6ba12768b0be-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/tayannn17",
-      "is_live": false
+      "is_live": true,
+      "title": "【NovillTown β】11日目 あの日に戻るとしても【宇品 凛】",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-12-09T13:32:28Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tayannn17-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
