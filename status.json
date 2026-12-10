@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T00:11:23+09:00",
+  "updated_at": "2026-12-11T00:26:24+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -103,11 +103,7 @@
       "display_name": "雷音雅",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/8e587a73-dcde-46e7-aab6-4611fcede0db-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/raionmiyabi",
-      "is_live": true,
-      "title": "【星の翼】生き残るは古参か？新参者か？【VTuber/ 雷音雅】",
-      "game_name": "StarWard",
-      "started_at": "2026-12-10T13:24:38Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_raionmiyabi-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -1073,7 +1069,7 @@
       "channel_url": "https://www.twitch.tv/sakeshiro_rei",
       "is_live": true,
       "title": "【飲酒】勝手に飯が出てくるゲーム",
-      "game_name": "PlateUp!",
+      "game_name": "VALORANT",
       "started_at": "2026-12-10T12:47:22Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakeshiro_rei-{width}x{height}.jpg"
     },
