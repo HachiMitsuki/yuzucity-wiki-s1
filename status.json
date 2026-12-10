@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T06:21:17+09:00",
+  "updated_at": "2026-12-10T11:16:19+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -949,7 +949,11 @@
       "display_name": "ayayadreams",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/fc11c8e6-34fb-48bd-8e93-1adadf833ae3-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/ayayadreams",
-      "is_live": false
+      "is_live": true,
+      "title": "duo @laplace_zero",
+      "game_name": "VALORANT",
+      "started_at": "2026-12-10T02:13:32Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ayayadreams-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
