@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T01:01:23+09:00",
+  "updated_at": "2026-12-11T01:26:23+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -149,11 +149,7 @@
       "display_name": "琉楓",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/20a3269d-b5ee-4358-9d32-7f45c849ea46-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/yuzumal_vtuber",
-      "is_live": true,
-      "title": "#和V6 今日はチル警察のお時間ですよっ！",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-10T13:10:40Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yuzumal_vtuber-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -261,11 +257,7 @@
       "display_name": "tosshi2532",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ed91c879-ec3a-4fb5-9376-e1e6b4a42404-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/tosshi2532",
-      "is_live": true,
-      "title": "【和GTA】あともう少しで終わるマ？",
-      "game_name": "Overwatch",
-      "started_at": "2026-12-10T11:58:04Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tosshi2532-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -1042,8 +1034,8 @@
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e7b767c7-a93c-4adc-8285-6ba12768b0be-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/tayannn17",
       "is_live": true,
-      "title": "【NovillTown β】12日目 人生も運命も抱きしめていこう【宇品 凛】",
-      "game_name": "Grand Theft Auto V",
+      "title": "【APEX】プラチナ行きたい！",
+      "game_name": "Apex Legends",
       "started_at": "2026-12-10T13:21:11Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tayannn17-{width}x{height}.jpg"
     },
