@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T02:36:21+09:00",
+  "updated_at": "2026-12-11T02:46:20+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -427,7 +427,11 @@
       "display_name": "はまりんさん",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/b26b567e-06c1-41eb-83f6-fb7d0bd3e9fd-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/ohigames14",
-      "is_live": false
+      "is_live": true,
+      "title": "【しーじ。】声帯ぶっこわしーじ。もりログから配信！！",
+      "game_name": "Rainbow Six Siege",
+      "started_at": "2026-12-10T17:41:48Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ohigames14-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -753,11 +757,7 @@
       "display_name": "Les_i7",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/51588f68-3aee-40b5-8ee6-fcf0d4cf23ea-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/les_i7",
-      "is_live": true,
-      "title": "【NOVILLTOWN】Day13 とりあえず楽しむべ",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-10T10:58:18Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_les_i7-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
