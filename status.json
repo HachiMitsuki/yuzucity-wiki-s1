@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T22:11:30+09:00",
+  "updated_at": "2026-12-10T22:21:28+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -653,11 +653,7 @@
       "display_name": "shoo_go",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/7befca59-e7dd-4df5-9b76-5f96a3c3f5b8-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/shoo_go",
-      "is_live": true,
-      "title": "【APEX】なぁんか先生になるみたぁい・・・！！(宙見ルナさんと)",
-      "game_name": "Apex Legends",
-      "started_at": "2026-12-10T11:35:33Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_shoo_go-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -1025,7 +1021,11 @@
       "display_name": "ayayadreams",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/fc11c8e6-34fb-48bd-8e93-1adadf833ae3-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/ayayadreams",
-      "is_live": false
+      "is_live": true,
+      "title": "冬らしい気温になっていただけると幸いです【NOVILLTOWN】",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-12-10T13:18:25Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ayayadreams-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
