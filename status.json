@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T02:16:21+09:00",
+  "updated_at": "2026-12-11T02:26:21+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -989,11 +989,7 @@
       "display_name": "ayayadreams",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/fc11c8e6-34fb-48bd-8e93-1adadf833ae3-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/ayayadreams",
-      "is_live": true,
-      "title": "冬らしい気温になっていただけると幸いです【NOVILLTOWN】",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-10T13:18:25Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ayayadreams-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
