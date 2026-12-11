@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T21:16:29+09:00",
+  "updated_at": "2026-12-11T21:21:29+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -525,7 +525,11 @@
       "display_name": "水嶺さめ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/38396cb4-476d-4114-8213-9397dba03f9a-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/samebxs",
-      "is_live": false
+      "is_live": true,
+      "title": "【#NOVILLTOWN 】飲酒らしいよ。試しにツール入れてみた／月城さめ 支店",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-12-11T12:17:03Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_samebxs-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -671,7 +675,11 @@
       "display_name": "タケパパ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/8fedbfc4-4e2c-4596-8d6c-0cf209ee8dcb-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/takeshipapa",
-      "is_live": false
+      "is_live": true,
+      "title": "MIOでPD 8日目",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-12-11T12:20:37Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_takeshipapa-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
