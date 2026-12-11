@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T00:01:27+09:00",
+  "updated_at": "2026-12-12T00:11:27+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -255,11 +255,7 @@
       "display_name": "レイざえもん",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/abe91130-a96d-40ec-b5b9-739aa5dec3c7-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/relly_o_ttv",
-      "is_live": true,
-      "title": "マスター行くのまだ間に合うかな？ｗ",
-      "game_name": "Apex Legends",
-      "started_at": "2026-12-11T08:51:46Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_relly_o_ttv-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -523,11 +519,7 @@
       "display_name": "黒夏クロ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/da704d4c-c97d-4a2b-bd3a-91dbbfd451d7-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/kuronatu_3367",
-      "is_live": true,
-      "title": "【DQM4】最後の地方に行くぞ",
-      "game_name": "DRAGON QUEST MONSTERS: The Withered World",
-      "started_at": "2026-12-11T11:32:12Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kuronatu_3367-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
