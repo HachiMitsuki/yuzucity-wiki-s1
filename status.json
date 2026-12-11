@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T22:11:29+09:00",
+  "updated_at": "2026-12-11T22:16:26+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -705,7 +705,11 @@
       "display_name": "しきのどり",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/75c82b09-6981-4ce5-8fe4-1c3f3370d88b-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/sikinodori",
-      "is_live": false
+      "is_live": true,
+      "title": "【Phasmophobia】クリスマスイベントだぁ！！早ない？",
+      "game_name": "Phasmophobia",
+      "started_at": "2026-12-11T13:11:33Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sikinodori-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -929,11 +933,7 @@
       "display_name": "バスタージャックオー",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/adca8d73-1c60-4874-8dc0-feddd10c0984-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/buster_jack",
-      "is_live": true,
-      "title": "【 #WoT】🔰AAA級戦犯の戦車乗り@buster_jack",
-      "game_name": "World of Tanks",
-      "started_at": "2026-12-11T10:56:59Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_buster_jack-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
