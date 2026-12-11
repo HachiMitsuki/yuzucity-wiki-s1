@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T22:01:28+09:00",
+  "updated_at": "2026-12-11T22:11:29+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -302,7 +302,7 @@
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/d034f1e4-9496-4054-8942-2f5a11ad35f0-profile_image-300x300.jpeg",
       "channel_url": "https://www.twitch.tv/tonsato",
       "is_live": true,
-      "title": "【VALORANT】キャリーおなしゃす w/つばさ けいじ mako なたみ3",
+      "title": "【VALORANT】キャリーおなしゃす w/つばさ けいじ コショウ なたみ3",
       "game_name": "VALORANT",
       "started_at": "2026-12-11T12:01:16Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tonsato-{width}x{height}.jpg"
@@ -775,7 +775,11 @@
       "display_name": "御神オルム",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/3d7a9283-a65e-473f-b501-70a6fd3d6b81-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/murasaki_orumu",
-      "is_live": false
+      "is_live": true,
+      "title": "【DQM4】一週間ぶり！！＃１【占い師系Vtuber/御神オルム】",
+      "game_name": "DRAGON QUEST MONSTERS: The Withered World",
+      "started_at": "2026-12-11T13:09:03Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mikami_orumu-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -1119,7 +1123,11 @@
       "display_name": "六識ムイカ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/06c68d5b-931d-4919-b653-707df220edf5-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/muishiki_jp",
-      "is_live": false
+      "is_live": true,
+      "title": "NOVILL TOWN 7日目 ヨツカ視点 メカパージデイ",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-12-11T13:07:33Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_muishiki_jp-{width}x{height}.jpg"
     },
     {
       "platform": "youtube",
