@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T03:01:23+09:00",
+  "updated_at": "2026-12-12T03:06:23+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -193,11 +193,7 @@
       "display_name": "千紫万紅",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/29efe5ed-d291-429c-bee8-eca3cb5f3335-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/senshi_bankou",
-      "is_live": true,
-      "title": "【#シミュグラ4】紅  翠アフターデイ5日目（65日目）「ミモザの日常」【千紫万紅】",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-11T09:57:39Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_senshi_bankou-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -789,11 +785,7 @@
       "display_name": "もみじるな",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/a1421fa9-f6b6-4e86-b9c4-b7b7978db81b-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/lunamomizi",
-      "is_live": true,
-      "title": "【#NVILLTOWN】Beta Day9【GTARP】",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-11T10:46:35Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lunamomizi-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -967,11 +959,7 @@
       "display_name": "夢ヶ咲よう",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/9e22c5c8-b2cb-4f21-8c8d-bbd0a70875af-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/yumegasaki_vt",
-      "is_live": true,
-      "title": "【 #GTA 】たくさんのむよ day14 月城よう視点 #NOVILLTOWN",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-11T12:03:38Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yumegasaki_vt-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
