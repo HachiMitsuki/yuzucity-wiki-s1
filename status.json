@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T21:21:29+09:00",
+  "updated_at": "2026-12-11T21:41:27+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -431,7 +431,11 @@
       "display_name": "はすまん",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/b1ab28af-ed7b-4ca9-a0c0-836fc519171f-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/has_man_ch",
-      "is_live": false
+      "is_live": true,
+      "title": "【RDR2】GTA6が出る８年前のゲーム初めてやります。",
+      "game_name": "Red Dead Redemption II",
+      "started_at": "2026-12-11T12:38:29Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_has_man_ch-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
