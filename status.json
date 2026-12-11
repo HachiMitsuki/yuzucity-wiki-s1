@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T21:56:37+09:00",
+  "updated_at": "2026-12-11T22:01:28+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -141,7 +141,11 @@
       "display_name": "こゆきくん",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/524473b5-a2a9-4fdf-b92f-91dc01ca8a26-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/nix_yuki0",
-      "is_live": false
+      "is_live": true,
+      "title": "【Sunrise Town】綿雪ニアの物語 Day７/今日はパージデイ",
+      "game_name": "Grand Theft Auto VI",
+      "started_at": "2026-12-11T12:58:36Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nix_yuki0-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -253,7 +257,11 @@
       "display_name": "鈴音しのり",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/6a8b5cd7-f2a6-488f-8777-5c65f2bbdd11-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/suzune4nori",
-      "is_live": false
+      "is_live": true,
+      "title": "【SUNRISE TOWN S2 #9】今日はやりたい放題【久遠 静莉】",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-12-11T12:57:48Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_suzune4nori-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
