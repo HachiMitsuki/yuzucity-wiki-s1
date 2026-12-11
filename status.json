@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T19:01:24+09:00",
+  "updated_at": "2026-12-11T19:06:24+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -951,7 +951,11 @@
       "display_name": "テキーラのカイさん",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/2a57578e-4f83-40f3-b286-65f016ea6538-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/gryokan",
-      "is_live": false
+      "is_live": true,
+      "title": "GTA５ Sunrise Town１０日目 本日パージデイ PDになれるぞ！！",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-12-11T10:03:19Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_gryokan-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
