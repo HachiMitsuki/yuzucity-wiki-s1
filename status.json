@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T22:06:30+09:00",
+  "updated_at": "2026-12-12T22:11:32+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -1095,7 +1095,11 @@
       "display_name": "六識ムイカ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/06c68d5b-931d-4919-b653-707df220edf5-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/muishiki_jp",
-      "is_live": false
+      "is_live": true,
+      "title": "NOVILL TOWN β最終日 ヨツカ視点",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-12-12T13:06:16Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_muishiki_jp-{width}x{height}.jpg"
     },
     {
       "platform": "youtube",
