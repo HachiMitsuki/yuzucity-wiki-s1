@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T16:06:22+09:00",
+  "updated_at": "2026-12-12T16:41:23+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -885,11 +885,7 @@
       "display_name": "甘兎さく",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/3dee1218-6d1d-4d62-82b3-1f4eb7e00527-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/amausaku",
-      "is_live": true,
-      "title": "【#PUBG】久しぶりのぱぷぱぷじー！ｗ.ごり @Gori_56",
-      "game_name": "PUBG: BATTLEGROUNDS",
-      "started_at": "2026-12-12T05:22:46Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_amausaku-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
