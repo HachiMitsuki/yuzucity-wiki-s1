@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T14:26:21+09:00",
+  "updated_at": "2026-12-12T15:16:21+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -886,7 +886,7 @@
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/3dee1218-6d1d-4d62-82b3-1f4eb7e00527-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/amausaku",
       "is_live": true,
-      "title": "【#PUBG】久しぶりのぱぷぱぷじー！ｗ.ごり",
+      "title": "【#PUBG】久しぶりのぱぷぱぷじー！ｗ.ごり @Gori_56",
       "game_name": "PUBG: BATTLEGROUNDS",
       "started_at": "2026-12-12T05:22:46Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_amausaku-{width}x{height}.jpg"
@@ -899,7 +899,11 @@
       "display_name": "エスカブイ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/dd0b99e8-df1f-4ff6-a221-5f5c43ab932a-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/esukanoo",
-      "is_live": false
+      "is_live": true,
+      "title": "ARK配信 にくまるARK鯖 Day2 初心者です",
+      "game_name": "ARK: Survival Ascended",
+      "started_at": "2026-12-12T06:15:28Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_esukanoo-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
