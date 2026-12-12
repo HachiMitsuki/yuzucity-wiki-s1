@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T22:01:31+09:00",
+  "updated_at": "2026-12-12T22:06:30+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -467,7 +467,11 @@
       "display_name": "はまりんさん",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/b26b567e-06c1-41eb-83f6-fb7d0bd3e9fd-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/ohigames14",
-      "is_live": false
+      "is_live": true,
+      "title": "【ちきんほーす】誰が馬や。もりログから配信！！",
+      "game_name": "Ultimate Chicken Horse",
+      "started_at": "2026-12-12T13:02:14Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ohigames14-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -639,7 +643,11 @@
       "display_name": "nabisco_ritz",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ff891d94-6a27-4f6e-9792-168a596d7a4a-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/nabisco_ritz",
-      "is_live": false
+      "is_live": true,
+      "title": "【Satisfactory】新しい土地を作りつつ進める【ゲーム雑談】",
+      "game_name": "Satisfactory",
+      "started_at": "2026-12-12T13:02:33Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nabisco_ritz-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
