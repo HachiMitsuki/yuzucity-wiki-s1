@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T23:31:26+09:00",
+  "updated_at": "2026-12-12T23:41:26+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -239,11 +239,7 @@
       "display_name": "レイざえもん",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/abe91130-a96d-40ec-b5b9-739aa5dec3c7-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/relly_o_ttv",
-      "is_live": true,
-      "title": "マスター行くのまだ間に合うかな？ｗ",
-      "game_name": "Apex Legends",
-      "started_at": "2026-12-12T11:24:45Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_relly_o_ttv-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -253,7 +249,11 @@
       "display_name": "鈴音しのり",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/6a8b5cd7-f2a6-488f-8777-5c65f2bbdd11-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/suzune4nori",
-      "is_live": false
+      "is_live": true,
+      "title": "【SUNRISE TOWN S2 #9】ただいま【久遠 静莉】",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-12-12T14:37:22Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_suzune4nori-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -487,11 +487,7 @@
       "display_name": "らいむさん",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/567c0e08-fc4a-4db6-9cb7-69b66a5fa25a-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/limesan_ttv",
-      "is_live": true,
-      "title": "【#Valorant】帰ってきました！ D2 79~",
-      "game_name": "VALORANT",
-      "started_at": "2026-12-12T12:38:36Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_limesan_ttv-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -874,8 +870,8 @@
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/61c5e1cf-f6fd-4e75-9ca0-99c9c7c3e4df-profile_image-300x300.jpeg",
       "channel_url": "https://www.twitch.tv/hiori_rost",
       "is_live": true,
-      "title": "【コラボ配信/初見大歓迎】飲酒カスタムだぁ！！！【Apex Legends】#HioriRost_LIVE",
-      "game_name": "Apex Legends",
+      "title": "【チル配信/初見大歓迎】最終日【 #NOVILLTOWN 】#HioriRost_LIVE",
+      "game_name": "Grand Theft Auto V",
       "started_at": "2026-12-12T13:49:36Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hiori_rost-{width}x{height}.jpg"
     },
