@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T19:11:26+09:00",
+  "updated_at": "2026-12-12T20:01:27+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -200,7 +200,7 @@
       "is_live": true,
       "title": "【#シミュグラ4】紅  翠アフターデイ6日目（66日目）「月下美人の微睡み」【千紫万紅】",
       "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-12T09:56:23Z",
+      "started_at": "2026-12-12T10:34:20Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_senshi_bankou-{width}x{height}.jpg"
     },
     {
@@ -271,11 +271,7 @@
       "display_name": "湊星いぐれ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/af6d5bbc-39ba-4a25-900d-0dc1ec879c86-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/i_minatoboshi",
-      "is_live": true,
-      "title": "【 #NOVILLTOWN 】最終日 一旦大会まで起きるね【湊星いぐれ視点】 #Fivem #スト鯖",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-12T08:26:57Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_i_minatoboshi-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
