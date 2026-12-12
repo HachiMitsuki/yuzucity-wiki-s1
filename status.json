@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T00:01:25+09:00",
+  "updated_at": "2026-12-13T00:06:27+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -83,11 +83,7 @@
       "display_name": "黒島みそぎ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/83688376-93e6-419d-8119-c806d19dce6d-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/kurosimamisogi",
-      "is_live": true,
-      "title": "【We Were Here too】脱出しよう天才（ばか）×天才（あほ）ｗ伏屋ななし 前作クリアできたし行けるでしょ！！！！また置いてかれる未来もある？？【初見歓迎】",
-      "game_name": "We Were Here Too",
-      "started_at": "2026-12-12T11:27:43Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kurosimamisogi-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -249,7 +245,11 @@
       "display_name": "鈴音しのり",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/6a8b5cd7-f2a6-488f-8777-5c65f2bbdd11-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/suzune4nori",
-      "is_live": false
+      "is_live": true,
+      "title": "【SUNRISE TOWN S2 #9】ただいま【久遠 静莉】",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-12-12T15:02:43Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_suzune4nori-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
