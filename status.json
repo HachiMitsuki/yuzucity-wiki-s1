@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T01:01:26+09:00",
+  "updated_at": "2026-12-13T01:06:27+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -853,11 +853,7 @@
       "display_name": "氷折ロスト",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/61c5e1cf-f6fd-4e75-9ca0-99c9c7c3e4df-profile_image-300x300.jpeg",
       "channel_url": "https://www.twitch.tv/hiori_rost",
-      "is_live": true,
-      "title": "【チル配信/初見大歓迎】最終日【 #NOVILLTOWN 】#HioriRost_LIVE",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-12T13:49:36Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hiori_rost-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -1049,11 +1045,7 @@
       "display_name": "かけたやん",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e7b767c7-a93c-4adc-8285-6ba12768b0be-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/tayannn17",
-      "is_live": true,
-      "title": "【NovillTown β】最終日-2 どこまでも、これからも旅は続いていく【宇品 凛】",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-12T12:22:40Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tayannn17-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
