@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T01:11:28+09:00",
+  "updated_at": "2026-12-13T01:31:25+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -1011,7 +1011,11 @@
       "display_name": "夢ヶ咲よう",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/9e22c5c8-b2cb-4f21-8c8d-bbd0a70875af-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/yumegasaki_vt",
-      "is_live": false
+      "is_live": true,
+      "title": "【 #GTA 】出遅れ最終日 day15 月城よう視点 #NOVILLTOWN",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-12-12T16:26:40Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yumegasaki_vt-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -1059,11 +1063,7 @@
       "display_name": "酒白ﾚｲ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/0944bc5c-b13d-4b0c-b353-015692e9d252-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/sakeshiro_rei",
-      "is_live": true,
-      "title": "【飲酒】深夜のちょっとだけ飲酒",
-      "game_name": "VALORANT",
-      "started_at": "2026-12-12T15:10:13Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakeshiro_rei-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
