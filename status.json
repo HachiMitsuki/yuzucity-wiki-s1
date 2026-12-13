@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T00:26:24+09:00",
+  "updated_at": "2026-12-14T00:41:24+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -849,11 +849,7 @@
       "display_name": "氷折ロスト",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/61c5e1cf-f6fd-4e75-9ca0-99c9c7c3e4df-profile_image-300x300.jpeg",
       "channel_url": "https://www.twitch.tv/hiori_rost",
-      "is_live": true,
-      "title": "【コラボ配信/初見大歓迎】スノレイ大喧嘩ティア表【みんなでティア表！】#HioriRost_LIVE",
-      "game_name": "Everyone's Tier List!",
-      "started_at": "2026-12-13T13:08:59Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hiori_rost-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
