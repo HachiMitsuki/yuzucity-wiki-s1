@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T22:11:25+09:00",
+  "updated_at": "2026-12-13T22:16:28+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -112,8 +112,8 @@
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/8e587a73-dcde-46e7-aab6-4611fcede0db-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/raionmiyabi",
       "is_live": true,
-      "title": "【星の翼】お前のエゴを俺のエゴに反射しろっ！！【VTuber/ 雷音雅】",
-      "game_name": "StarWard",
+      "title": "お前のエゴを俺のエゴに反射しろっ！！【VTuber/ 雷音雅】",
+      "game_name": "ARKNIGHTS: ENDFIELD",
       "started_at": "2026-12-13T10:30:38Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_raionmiyabi-{width}x{height}.jpg"
     },
@@ -485,7 +485,11 @@
       "display_name": "ももたろうさん",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e963178f-1359-427c-864a-23aaeb8d383b-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/momotarou_vt",
-      "is_live": false
+      "is_live": true,
+      "title": "【OUTLIER】まぎれろ【ももたろう】",
+      "game_name": "OUTLiER",
+      "started_at": "2026-12-13T13:13:55Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_momotarou_vt-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -1050,8 +1054,8 @@
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e7b767c7-a93c-4adc-8285-6ba12768b0be-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/tayannn17",
       "is_live": true,
-      "title": "【APEX】くれーはがキャリーする",
-      "game_name": "Apex Legends",
+      "title": "【valorant】くれーはがキャリーする",
+      "game_name": "VALORANT",
       "started_at": "2026-12-13T12:03:25Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tayannn17-{width}x{height}.jpg"
     },
@@ -1083,7 +1087,11 @@
       "display_name": "六識ムイカ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/06c68d5b-931d-4919-b653-707df220edf5-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/muishiki_jp",
-      "is_live": false
+      "is_live": true,
+      "title": "ほぼ初のVALO キャラを知ろう編",
+      "game_name": "VALORANT",
+      "started_at": "2026-12-13T13:15:35Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_muishiki_jp-{width}x{height}.jpg"
     },
     {
       "platform": "youtube",
