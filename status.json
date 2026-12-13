@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T22:46:25+09:00",
+  "updated_at": "2026-12-13T23:01:26+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -97,7 +97,11 @@
       "display_name": "yutaa0000",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/40cca9c9-8bf2-4650-a23e-922da9afc4aa-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/yutaa0000",
-      "is_live": false
+      "is_live": true,
+      "title": "Sunrise Town 13日目",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-12-13T14:00:39Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yutaa0000-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -623,11 +627,7 @@
       "display_name": "nabisco_ritz",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ff891d94-6a27-4f6e-9792-168a596d7a4a-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/nabisco_ritz",
-      "is_live": true,
-      "title": "【Satisfactory】技術よりも何よりも屋根がない【ゲーム雑談】",
-      "game_name": "Satisfactory",
-      "started_at": "2026-12-13T11:20:00Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nabisco_ritz-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -1058,8 +1058,8 @@
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e7b767c7-a93c-4adc-8285-6ba12768b0be-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/tayannn17",
       "is_live": true,
-      "title": "【valorant】くれーはがキャリーする",
-      "game_name": "VALORANT",
+      "title": "【雑談】NovillTownのちょっとした振り返り",
+      "game_name": "Just Chatting",
       "started_at": "2026-12-13T12:03:25Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tayannn17-{width}x{height}.jpg"
     },
