@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T17:31:22+09:00",
+  "updated_at": "2026-12-13T17:46:24+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -223,7 +223,11 @@
       "display_name": "レイざえもん",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/abe91130-a96d-40ec-b5b9-739aa5dec3c7-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/relly_o_ttv",
-      "is_live": false
+      "is_live": true,
+      "title": "マスター行くのまだ間に合うかな？ｗ",
+      "game_name": "Apex Legends",
+      "started_at": "2026-12-13T08:43:11Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_relly_o_ttv-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -467,7 +471,11 @@
       "display_name": "黒夏クロ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/da704d4c-c97d-4a2b-bd3a-91dbbfd451d7-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/kuronatu_3367",
-      "is_live": false
+      "is_live": true,
+      "title": "【AEMORED CORE VI】軽量ボディのトゥーハンド",
+      "game_name": "ARMORED CORE VI FIRES OF RUBICON",
+      "started_at": "2026-12-13T08:41:12Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kuronatu_3367-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
