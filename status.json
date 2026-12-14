@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T23:16:32+09:00",
+  "updated_at": "2026-12-14T23:36:27+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -111,7 +111,11 @@
       "display_name": "雷音雅",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/8e587a73-dcde-46e7-aab6-4611fcede0db-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/raionmiyabi",
-      "is_live": false
+      "is_live": true,
+      "title": "【星の翼】シャフランっ！！【VTuber/ 雷音雅】",
+      "game_name": "StarWard",
+      "started_at": "2026-12-14T14:32:20Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_raionmiyabi-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -1057,7 +1061,7 @@
       "channel_url": "https://www.twitch.tv/sakeshiro_rei",
       "is_live": true,
       "title": "【飲酒】無職、産まれる",
-      "game_name": "Grand Theft Auto V",
+      "game_name": "VALORANT",
       "started_at": "2026-12-14T12:41:38Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakeshiro_rei-{width}x{height}.jpg"
     },
@@ -1069,7 +1073,11 @@
       "display_name": "水瀬しんじ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/28aa02ec-5a88-40a5-82e3-4ea0ab6abe57-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/minaseshinji",
-      "is_live": false
+      "is_live": true,
+      "title": "探索全然できてないしそろそろ星声集めないとやばい【＃鳴潮】1",
+      "game_name": "Wuthering Waves",
+      "started_at": "2026-12-14T14:35:19Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_minaseshinji-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
