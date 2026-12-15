@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T22:46:25+09:00",
+  "updated_at": "2026-12-15T22:51:26+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -223,7 +223,11 @@
       "display_name": "makotomo_twitch",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/0a2ef1b9-5416-4066-b346-dd181f875d54-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/makotomo_twitch",
-      "is_live": false
+      "is_live": true,
+      "title": "【VALORANT】デスマ→スイフト→フルパコンペ！",
+      "game_name": "",
+      "started_at": "2026-12-15T13:50:33Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_makotomo_twitch-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -535,7 +539,11 @@
       "display_name": "たくるす",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/28ee9b13-57e0-4828-9b2c-e7b126775c20-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/takurusu8",
-      "is_live": false
+      "is_live": true,
+      "title": "【 Minecraft | #ねおクラ2nd 】 #79 今夜はギルドクエストのお手伝いや採掘を | たくるす【初見さん・コメント・ROM専大歓迎・JP/EN】",
+      "game_name": "Minecraft",
+      "started_at": "2026-12-15T13:48:06Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_takurusu8-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
