@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T01:31:22+09:00",
+  "updated_at": "2026-12-16T01:41:20+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -574,8 +574,8 @@
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/315a84fd-90c1-4dd8-8a98-7362cf5de213-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/inukuma_ryou",
       "is_live": true,
-      "title": "【 #白銀の城 】やってみようの会 【#個人V #Vtuber 】",
-      "game_name": "Silver Palace",
+      "title": "【 #スタレ 】やってみようの会 【#個人V #Vtuber 】",
+      "game_name": "Honkai: Star Rail",
       "started_at": "2026-12-15T13:09:01Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_inukuma_ryou-{width}x{height}.jpg"
     },
@@ -941,11 +941,7 @@
       "display_name": "還路くがな",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/7d942085-c1a9-41e8-a2d0-58387befded2-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/kugana00",
-      "is_live": true,
-      "title": "#LegaFF14 再戦 Crystal Rise! vol.3 © SQUARE ENIX",
-      "game_name": "FINAL FANTASY XIV ONLINE",
-      "started_at": "2026-12-15T11:59:26Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kugana00-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
