@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T00:56:21+09:00",
+  "updated_at": "2026-12-16T01:01:22+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -937,11 +937,7 @@
       "display_name": "架空らの",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/08f9cf77-f041-4085-8b62-9a83ad781ef1-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/ranokaku_u",
-      "is_live": true,
-      "title": "【#SunriseTown】6日目のPD",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-15T14:23:52Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ranokaku_u-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -1039,11 +1035,7 @@
       "display_name": "酒白ﾚｲ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/0944bc5c-b13d-4b0c-b353-015692e9d252-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/sakeshiro_rei",
-      "is_live": true,
-      "title": "【飲酒】社内評価を書く(ガチ",
-      "game_name": "",
-      "started_at": "2026-12-15T13:19:00Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakeshiro_rei-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
