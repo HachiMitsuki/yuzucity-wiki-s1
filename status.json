@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T21:01:28+09:00",
+  "updated_at": "2026-12-15T21:06:25+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -83,7 +83,11 @@
       "display_name": "黒島みそぎ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/83688376-93e6-419d-8119-c806d19dce6d-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/kurosimamisogi",
-      "is_live": false
+      "is_live": true,
+      "title": "【APEX】 珍しいメンツでフルパだ！！たぶんうるさいｗRT、めろたや【初見歓迎】",
+      "game_name": "Apex Legends",
+      "started_at": "2026-12-15T12:00:52Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kurosimamisogi-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -801,7 +805,11 @@
       "display_name": "もみじるな",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/a1421fa9-f6b6-4e86-b9c4-b7b7978db81b-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/lunamomizi",
-      "is_live": false
+      "is_live": true,
+      "title": "【#BorderTowns】Season4Day9【GTARP】",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-12-15T12:05:21Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lunamomizi-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
