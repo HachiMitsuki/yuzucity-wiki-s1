@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T00:01:22+09:00",
+  "updated_at": "2026-12-16T00:16:23+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -231,11 +231,7 @@
       "display_name": "makotomo_twitch",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/0a2ef1b9-5416-4066-b346-dd181f875d54-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/makotomo_twitch",
-      "is_live": true,
-      "title": "【VALORANT】リハビリValorant",
-      "game_name": "",
-      "started_at": "2026-12-15T13:50:33Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_makotomo_twitch-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -285,11 +281,7 @@
       "display_name": "tosshi2532",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ed91c879-ec3a-4fb5-9376-e1e6b4a42404-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/tosshi2532",
-      "is_live": true,
-      "title": "【Goose Goose Duck】変人たちによる人狼バトル",
-      "game_name": "Goose Goose Duck",
-      "started_at": "2026-12-15T12:13:04Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tosshi2532-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
