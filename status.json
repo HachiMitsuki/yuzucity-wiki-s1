@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T20:46:29+09:00",
+  "updated_at": "2026-12-15T21:01:28+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -841,7 +841,11 @@
       "display_name": "ユノチヤン",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/2ef58767-d6b9-43bc-9c2e-ec234b669396-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/ynym0o",
-      "is_live": false
+      "is_live": true,
+      "title": "クリスマスの予定＝仕事(残業確定) @ynym0o ※NoCheer&Bits/ビッツ禁止",
+      "game_name": "ELDEN RING",
+      "started_at": "2026-12-15T11:59:47Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ynym0o-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -941,7 +945,11 @@
       "display_name": "還路くがな",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/7d942085-c1a9-41e8-a2d0-58387befded2-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/kugana00",
-      "is_live": false
+      "is_live": true,
+      "title": "#LegaFF14 再戦 Crystal Rise! vol.3 © SQUARE ENIX",
+      "game_name": "FINAL FANTASY XIV ONLINE",
+      "started_at": "2026-12-15T11:59:26Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kugana00-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
