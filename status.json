@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T02:21:20+09:00",
+  "updated_at": "2026-12-16T02:36:20+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -59,11 +59,7 @@
       "display_name": "柚木なつな",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/c683c860-8df2-4993-b771-342e330ffd6c-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/natsuna33",
-      "is_live": true,
-      "title": "🔴LIVE  深夜のちる雑談 おやすみ言いに来て",
-      "game_name": "Just Chatting",
-      "started_at": "2026-12-15T15:00:11Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_natsuna33-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -193,11 +189,7 @@
       "display_name": "千紫万紅",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/29efe5ed-d291-429c-bee8-eca3cb5f3335-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/senshi_bankou",
-      "is_live": true,
-      "title": "【#スト鯖ONCE】Once Human１日目【千紫万紅】",
-      "game_name": "Once Human",
-      "started_at": "2026-12-15T10:55:26Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_senshi_bankou-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
