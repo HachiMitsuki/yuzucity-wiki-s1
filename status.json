@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T21:41:28+09:00",
+  "updated_at": "2026-12-15T21:46:29+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -495,11 +495,7 @@
       "display_name": "黒夏クロ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/da704d4c-c97d-4a2b-bd3a-91dbbfd451d7-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/kuronatu_3367",
-      "is_live": true,
-      "title": "【AEMORED CORE VI】ウォルター、何を考えている？",
-      "game_name": "ARMORED CORE VI FIRES OF RUBICON",
-      "started_at": "2026-12-15T09:42:13Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kuronatu_3367-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -761,7 +757,11 @@
       "display_name": "べりぃぷる",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/6470347a-82af-4be9-b831-934bddd4cb11-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/veryiplu",
-      "is_live": false
+      "is_live": true,
+      "title": "〖 顔出し 〗まだケンタッキー頼んでません",
+      "game_name": "VALORANT",
+      "started_at": "2026-12-15T12:43:02Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_veryiplu-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
