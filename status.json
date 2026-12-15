@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T22:51:26+09:00",
+  "updated_at": "2026-12-15T22:56:26+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -125,7 +125,11 @@
       "display_name": "ただノパンダ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/2dcd8c27-0856-4674-9927-4cf4a4ddd986-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/tadanopannda",
-      "is_live": false
+      "is_live": true,
+      "title": "DCPグラセフ２ 熱くはない ８１話目",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-12-15T13:53:06Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tadanopannda-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -224,7 +228,7 @@
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/0a2ef1b9-5416-4066-b346-dd181f875d54-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/makotomo_twitch",
       "is_live": true,
-      "title": "【VALORANT】デスマ→スイフト→フルパコンペ！",
+      "title": "【VALORANT】リハビリValorant",
       "game_name": "",
       "started_at": "2026-12-15T13:50:33Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_makotomo_twitch-{width}x{height}.jpg"
