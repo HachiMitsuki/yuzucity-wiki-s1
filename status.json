@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T21:51:30+09:00",
+  "updated_at": "2026-12-16T21:56:31+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -415,7 +415,11 @@
       "display_name": "クレイジーパンダ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/3ea4c9c7-58a4-4c83-b171-14f573ce6f91-profile_image-300x300.jpeg",
       "channel_url": "https://www.twitch.tv/karagenki0011",
-      "is_live": false
+      "is_live": true,
+      "title": "【ARK Survival Ascended】この世界でもひたすらがんばりたい【#ASAにくまるさば】",
+      "game_name": "ARK: Survival Ascended",
+      "started_at": "2026-12-16T12:51:18Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_crazypanda_0011-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
