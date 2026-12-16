@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T22:11:29+09:00",
+  "updated_at": "2026-12-16T22:31:32+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -997,7 +997,11 @@
       "display_name": "還路くがな",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/7d942085-c1a9-41e8-a2d0-58387befded2-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/kugana00",
-      "is_live": false
+      "is_live": true,
+      "title": "【BOMBANANA!】冷静組でやってやろうじゃんかw/せつか、かけたや",
+      "game_name": "BOMBANANA!",
+      "started_at": "2026-12-16T13:28:49Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kugana00-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -1021,7 +1025,11 @@
       "display_name": "せつかだよぉ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/c2e1ab5d-9204-492d-953a-52e3fa071177-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/setukaimaboku",
-      "is_live": false
+      "is_live": true,
+      "title": "【#BOMBANANA!】デバフ背負って爆弾解除しろだって？出来らァ！！ w/くがな、かけたや",
+      "game_name": "BOMBANANA!",
+      "started_at": "2026-12-16T13:28:51Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_setukaimaboku-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -1069,7 +1077,11 @@
       "display_name": "かけたやん",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e7b767c7-a93c-4adc-8285-6ba12768b0be-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/tayannn17",
-      "is_live": false
+      "is_live": true,
+      "title": "【BOMBANANA!】色分からないんですけど大丈夫ですかね？ w/くがーな、せつーか",
+      "game_name": "BOMBANANA!",
+      "started_at": "2026-12-16T13:28:52Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tayannn17-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
