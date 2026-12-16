@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T10:26:20+09:00",
+  "updated_at": "2026-12-16T10:36:21+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -169,11 +169,7 @@
       "display_name": "御蔵かなた",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/78fe7931-a8e3-4f35-b97f-670f7ca72665-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/ockanata",
-      "is_live": true,
-      "title": "朝活",
-      "game_name": "Reshine",
-      "started_at": "2026-12-15T22:33:08Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ockanata-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
