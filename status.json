@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T16:41:27+09:00",
+  "updated_at": "2026-12-16T17:06:27+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -319,11 +319,7 @@
       "display_name": "甘生ゑび",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/53c97d45-a04c-4c31-8ba6-946ad0939fc3-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/ebi_tabetayo",
-      "is_live": true,
-      "title": "【#歌枠 】声を出せ～～～～",
-      "game_name": "Just Chatting",
-      "started_at": "2026-12-16T06:00:43Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ebi_tabetayo-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -741,11 +737,7 @@
       "display_name": "Les_i7",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/51588f68-3aee-40b5-8ee6-fcf0d4cf23ea-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/les_i7",
-      "is_live": true,
-      "title": "音読練習と言うなのカラオケ",
-      "game_name": "Just Chatting",
-      "started_at": "2026-12-16T06:18:55Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_les_i7-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -885,7 +877,11 @@
       "display_name": "甘兎さく",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/3dee1218-6d1d-4d62-82b3-1f4eb7e00527-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/amausaku",
-      "is_live": false
+      "is_live": true,
+      "title": "【#valo】カスタムに向けてソロ練習＆Vの動きがよくなったみてほしい！！！！！！！",
+      "game_name": "VALORANT",
+      "started_at": "2026-12-16T08:01:12Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_amausaku-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
