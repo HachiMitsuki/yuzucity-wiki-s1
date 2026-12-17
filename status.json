@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T21:26:34+09:00",
+  "updated_at": "2026-12-17T21:31:31+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -947,11 +947,7 @@
       "display_name": "aoto_hiiragi",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/a7a6c003-30ed-4a6e-91c3-896dcd6bf304-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/aoto_hiiragi",
-      "is_live": true,
-      "title": "ほぼ初見バイオ7 Part2（BIOHAZARD 7 resident evil）",
-      "game_name": "RESIDENT EVIL 7 biohazard",
-      "started_at": "2026-12-17T10:19:19Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aoto_hiiragi-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
