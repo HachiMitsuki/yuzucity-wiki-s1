@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T23:36:26+09:00",
+  "updated_at": "2026-12-17T23:51:21+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -659,7 +659,11 @@
       "display_name": "タケパパ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/8fedbfc4-4e2c-4596-8d6c-0cf209ee8dcb-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/takeshipapa",
-      "is_live": false
+      "is_live": true,
+      "title": "MIOPD10日目",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-12-17T14:46:42Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_takeshipapa-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -957,11 +961,7 @@
       "display_name": "還路くがな",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/7d942085-c1a9-41e8-a2d0-58387befded2-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/kugana00",
-      "is_live": true,
-      "title": "【FF14/ © SQUARE ENIX 】若葉組#8 紅蓮に向けて",
-      "game_name": "FINAL FANTASY XIV ONLINE",
-      "started_at": "2026-12-17T11:25:25Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kugana00-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
