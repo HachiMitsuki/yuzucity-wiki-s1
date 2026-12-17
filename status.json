@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T14:21:21+09:00",
+  "updated_at": "2026-12-17T14:46:23+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -359,7 +359,11 @@
       "display_name": "live_zer0",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/6e4d821e-d3fb-4538-ab7d-db54c2bf8f04-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/live_zer0",
-      "is_live": false
+      "is_live": true,
+      "title": "アセに帰還したい",
+      "game_name": "VALORANT",
+      "started_at": "2026-12-17T05:41:07Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_live_zer0-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -879,11 +883,7 @@
       "display_name": "エスカブイ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/dd0b99e8-df1f-4ff6-a221-5f5c43ab932a-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/esukanoo",
-      "is_live": true,
-      "title": "VALORANT配信 ソロコンペ",
-      "game_name": "VALORANT",
-      "started_at": "2026-12-17T03:53:45Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_esukanoo-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
