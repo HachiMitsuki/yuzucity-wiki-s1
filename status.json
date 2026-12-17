@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T23:16:23+09:00",
+  "updated_at": "2026-12-17T23:26:24+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -193,11 +193,7 @@
       "display_name": "千紫万紅",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/29efe5ed-d291-429c-bee8-eca3cb5f3335-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/senshi_bankou",
-      "is_live": true,
-      "title": "【#スト鯖ONCE】Once Human３日目【千紫万紅】",
-      "game_name": "Once Human",
-      "started_at": "2026-12-17T11:16:31Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_senshi_bankou-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -267,11 +263,7 @@
       "display_name": "湊星いぐれ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/af6d5bbc-39ba-4a25-900d-0dc1ec879c86-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/i_minatoboshi",
-      "is_live": true,
-      "title": "【 #VALORANT 】 フルパ チェンバーOTP【湊星いぐれ】",
-      "game_name": "VALORANT",
-      "started_at": "2026-12-17T12:13:55Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_i_minatoboshi-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -919,11 +911,7 @@
       "display_name": "エスカブイ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/dd0b99e8-df1f-4ff6-a221-5f5c43ab932a-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/esukanoo",
-      "is_live": true,
-      "title": "めっちゃカメレオン配信 にくまるARK鯖のメンバーでやる",
-      "game_name": "MECCHA CHAMELEON",
-      "started_at": "2026-12-17T12:25:51Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_esukanoo-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
