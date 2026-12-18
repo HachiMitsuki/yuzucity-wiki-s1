@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T00:06:27+09:00",
+  "updated_at": "2026-12-19T00:21:23+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -667,11 +667,7 @@
       "display_name": "タケパパ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/8fedbfc4-4e2c-4596-8d6c-0cf209ee8dcb-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/takeshipapa",
-      "is_live": true,
-      "title": "MIOPD11日目",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-18T12:02:22Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_takeshipapa-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -1056,8 +1052,8 @@
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/0944bc5c-b13d-4b0c-b353-015692e9d252-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/sakeshiro_rei",
       "is_live": true,
-      "title": "【飲酒】資格勉強から逃げてます",
-      "game_name": "Just Chatting",
+      "title": "【飲酒】資格勉強を、しよう",
+      "game_name": "VALORANT",
       "started_at": "2026-12-18T13:26:21Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakeshiro_rei-{width}x{height}.jpg"
     },
