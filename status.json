@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T00:46:26+09:00",
+  "updated_at": "2026-12-19T01:01:25+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -419,7 +419,11 @@
       "display_name": "クレイジーパンダ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/3ea4c9c7-58a4-4c83-b171-14f573ce6f91-profile_image-300x300.jpeg",
       "channel_url": "https://www.twitch.tv/karagenki0011",
-      "is_live": false
+      "is_live": true,
+      "title": "まったりペルソナ4をやろうとおもっている次第です【＃3.5】",
+      "game_name": "Persona 4 Golden",
+      "started_at": "2026-12-18T15:56:41Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_crazypanda_0011-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -825,11 +829,7 @@
       "display_name": "もみじるな",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/a1421fa9-f6b6-4e86-b9c4-b7b7978db81b-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/lunamomizi",
-      "is_live": true,
-      "title": "【#WARDOGS】負け犬だってやってやる！【自由に遊ぶ】",
-      "game_name": "WARDOGS",
-      "started_at": "2026-12-18T12:50:33Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lunamomizi-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
