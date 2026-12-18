@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T21:36:28+09:00",
+  "updated_at": "2026-12-18T21:51:28+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -829,7 +829,11 @@
       "display_name": "もみじるな",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/a1421fa9-f6b6-4e86-b9c4-b7b7978db81b-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/lunamomizi",
-      "is_live": false
+      "is_live": true,
+      "title": "【#WARDOGS】負け犬だってやってやる！【自由に遊ぶ】",
+      "game_name": "WARDOGS",
+      "started_at": "2026-12-18T12:50:33Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lunamomizi-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -861,7 +865,7 @@
       "channel_url": "https://www.twitch.tv/gekka_shigure",
       "is_live": true,
       "title": "LSC打ち上げそのに",
-      "game_name": "Gartic Phone",
+      "game_name": "",
       "started_at": "2026-12-18T12:07:28Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_gekka_shigure-{width}x{height}.jpg"
     },
