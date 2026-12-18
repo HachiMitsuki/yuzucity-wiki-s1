@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T03:21:22+09:00",
+  "updated_at": "2026-12-19T03:26:21+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -491,11 +491,7 @@
       "display_name": "うぃんたです",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ce86d022-1a8d-4907-a62c-270f40730725-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/imwint4r",
-      "is_live": true,
-      "title": "ヴァロラント ぷら2いきたい",
-      "game_name": "VALORANT",
-      "started_at": "2026-12-18T13:43:58Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_imwint4r-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
