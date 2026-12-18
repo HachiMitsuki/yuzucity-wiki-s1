@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T02:01:22+09:00",
+  "updated_at": "2026-12-19T02:26:22+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -63,11 +63,7 @@
       "display_name": "柚木なつな",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/c683c860-8df2-4993-b771-342e330ffd6c-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/natsuna33",
-      "is_live": true,
-      "title": "🔴LIVE 実写配信🌻今日こそ全員寝かせるレベルのちる配信",
-      "game_name": "VALORANT",
-      "started_at": "2026-12-18T15:00:30Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_natsuna33-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -681,11 +677,7 @@
       "display_name": "しきのどり",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/75c82b09-6981-4ce5-8fe4-1c3f3370d88b-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/sikinodori",
-      "is_live": true,
-      "title": "【APEX】スプリセだぁ リア友来るまで参加型 ゴル帯",
-      "game_name": "Apex Legends",
-      "started_at": "2026-12-18T15:22:35Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sikinodori-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
