@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T02:26:24+09:00",
+  "updated_at": "2026-12-20T02:31:24+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -133,11 +133,7 @@
       "display_name": "こゆきくん",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/524473b5-a2a9-4fdf-b92f-91dc01ca8a26-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/nix_yuki0",
-      "is_live": true,
-      "title": "【Sunrise Town】綿雪ニアの物語 Day１３",
-      "game_name": "Grand Theft Auto VI",
-      "started_at": "2026-12-19T14:44:35Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nix_yuki0-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -147,11 +143,7 @@
       "display_name": "トンちゃんねる",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ff8c73d2-0fa0-43e6-b8bd-0e6deb8b210e-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/tonpuson_84",
-      "is_live": true,
-      "title": "［Mocha City］Day2 元気にお金稼ぎ！！",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-19T13:09:31Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tonpuson_84-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
