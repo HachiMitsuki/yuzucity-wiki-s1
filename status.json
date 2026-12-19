@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T20:31:31+09:00",
+  "updated_at": "2026-12-19T20:36:29+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -79,7 +79,11 @@
       "display_name": "黒島みそぎ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/83688376-93e6-419d-8119-c806d19dce6d-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/kurosimamisogi",
-      "is_live": false
+      "is_live": true,
+      "title": "【We Were Here too】今日も脱出しよう！！前回も置いていかれた…今回は攻略見ながら2人での脱出ルートを目指す！！！ｗ伏屋ななし 【初見歓迎】",
+      "game_name": "We Were Here Too",
+      "started_at": "2026-12-19T11:33:41Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kurosimamisogi-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
