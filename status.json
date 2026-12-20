@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T01:51:23+09:00",
+  "updated_at": "2026-12-21T02:01:22+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -319,11 +319,7 @@
       "display_name": "ネスタゆぅ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/b3c1eed7-6cd6-4ce3-891d-91a7c3ac3a3e-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/nestayuu59",
-      "is_live": true,
-      "title": "【VSTCity】 遂にきたぞVSTCity！今回は〇〇やります！",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-20T10:20:22Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nestayuu59-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -585,11 +581,7 @@
       "display_name": "伊貫隈怜",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/315a84fd-90c1-4dd8-8a98-7362cf5de213-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/inukuma_ryou",
-      "is_live": true,
-      "title": "【 #VALORANT 】フルパに誘われました w/かずっちゃんs/赤場黒亜s/天月六夜s/黒瀬冬夜s 【#個人V #Vtuber 】",
-      "game_name": "VALORANT",
-      "started_at": "2026-12-20T13:00:28Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_inukuma_ryou-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -739,11 +731,7 @@
       "display_name": "御神オルム",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/3d7a9283-a65e-473f-b501-70a6fd3d6b81-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/murasaki_orumu",
-      "is_live": true,
-      "title": "【VSTCity】ロールプレイの潤滑油＃１【占い師系Vtuber/御神オルム】",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-20T10:06:21Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mikami_orumu-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
