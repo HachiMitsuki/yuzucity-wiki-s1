@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T17:01:28+09:00",
+  "updated_at": "2026-12-20T18:31:26+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -100,8 +100,8 @@
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/8e587a73-dcde-46e7-aab6-4611fcede0db-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/raionmiyabi",
       "is_live": true,
-      "title": "【星の翼】エゴイスト・雷音雅【VTuber/ 雷音雅】",
-      "game_name": "StarWard",
+      "title": "エゴイスト・雷音雅【VTuber/ 雷音雅】",
+      "game_name": "Arknights",
       "started_at": "2026-12-20T06:11:40Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_raionmiyabi-{width}x{height}.jpg"
     },
@@ -471,7 +471,11 @@
       "display_name": "黒夏クロ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/da704d4c-c97d-4a2b-bd3a-91dbbfd451d7-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/kuronatu_3367",
-      "is_live": false
+      "is_live": true,
+      "title": "【FRIEND CITY #2】爆散署長日記",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-12-20T09:27:21Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kuronatu_3367-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -971,7 +975,11 @@
       "display_name": "氷見谷シロ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/073b3472-5277-43a9-b46f-133944f47007-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/himiya_shiro",
-      "is_live": false
+      "is_live": true,
+      "title": "【#和GTA】afterDay最終日 最後までチョコたっぷり〜【氷見谷しろ/新人Vtuber】",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-12-20T09:30:29Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_himiya_shiro-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
