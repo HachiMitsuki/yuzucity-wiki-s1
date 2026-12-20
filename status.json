@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T16:31:26+09:00",
+  "updated_at": "2026-12-20T17:01:28+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -327,7 +327,11 @@
       "display_name": "甘生ゑび",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/53c97d45-a04c-4c31-8ba6-946ad0939fc3-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/ebi_tabetayo",
-      "is_live": false
+      "is_live": true,
+      "title": "【#雑談 】俺様はドM…はずだった",
+      "game_name": "Just Chatting",
+      "started_at": "2026-12-20T07:56:58Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ebi_tabetayo-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -587,11 +591,7 @@
       "display_name": "nabisco_ritz",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ff891d94-6a27-4f6e-9792-168a596d7a4a-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/nabisco_ritz",
-      "is_live": true,
-      "title": "【EFT:PVE】寝起きタルコフPVE【ゲーム雑談】",
-      "game_name": "Escape from Tarkov",
-      "started_at": "2026-12-20T04:18:41Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nabisco_ritz-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
