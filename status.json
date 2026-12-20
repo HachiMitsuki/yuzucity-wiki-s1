@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T22:06:25+09:00",
+  "updated_at": "2026-12-20T22:11:27+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -83,11 +83,7 @@
       "display_name": "黒島みそぎ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/83688376-93e6-419d-8119-c806d19dce6d-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/kurosimamisogi",
-      "is_live": true,
-      "title": "【Left! Left! LEFT!】安全運転？？なんだそれ？ｗ伏屋ななし【初見歓迎】",
-      "game_name": "Left! Left! LEFT!",
-      "started_at": "2026-12-20T12:01:47Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kurosimamisogi-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -287,7 +283,11 @@
       "display_name": "湊星いぐれ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/af6d5bbc-39ba-4a25-900d-0dc1ec879c86-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/i_minatoboshi",
-      "is_live": false
+      "is_live": true,
+      "title": "【 Re:Life】2日目 警察研修だぁ【青鞠いぐれ視点】#リライフ",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-12-20T13:09:56Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_i_minatoboshi-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
