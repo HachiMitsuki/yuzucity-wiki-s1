@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T23:56:25+09:00",
+  "updated_at": "2026-12-21T00:11:24+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -253,7 +253,11 @@
       "display_name": "鈴音しのり",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/6a8b5cd7-f2a6-488f-8777-5c65f2bbdd11-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/suzune4nori",
-      "is_live": false
+      "is_live": true,
+      "title": "【SUNRISE TOWN S2 #13】お金が増えてない~!!【久遠 静莉】",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-12-20T15:07:37Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_suzune4nori-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -1064,8 +1068,8 @@
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/0944bc5c-b13d-4b0c-b353-015692e9d252-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/sakeshiro_rei",
       "is_live": true,
-      "title": "【飲酒】M-1の決勝を見てます→valo",
-      "game_name": "VALORANT",
+      "title": "【飲酒】M-1の決勝を見てます→APEX",
+      "game_name": "Apex Legends",
       "started_at": "2026-12-20T12:36:44Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakeshiro_rei-{width}x{height}.jpg"
     },
