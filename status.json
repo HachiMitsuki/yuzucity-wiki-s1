@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T22:51:33+09:00",
+  "updated_at": "2026-12-20T23:11:26+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -213,11 +213,7 @@
       "display_name": "千紫万紅",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/29efe5ed-d291-429c-bee8-eca3cb5f3335-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/senshi_bankou",
-      "is_live": true,
-      "title": "【#スト鯖ONCE】Once Human６日目そろそろソロを脱したい…【千紫万紅】",
-      "game_name": "Once Human",
-      "started_at": "2026-12-20T07:09:37Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_senshi_bankou-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -449,11 +445,7 @@
       "display_name": "こるぅな",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e3dae5ce-b02a-4982-94a3-ce4aa72fd971-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/koruuna",
-      "is_live": true,
-      "title": "【#VALORANT】今日は先生がいるらしい！？",
-      "game_name": "VALORANT",
-      "started_at": "2026-12-20T09:52:32Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_koruuna-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -798,7 +790,7 @@
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/51588f68-3aee-40b5-8ee6-fcf0d4cf23ea-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/les_i7",
       "is_live": true,
-      "title": "【Sunrise】Day7 今日はただのlesだ",
+      "title": "【Sunrise】Day8 新人来るらしい",
       "game_name": "Grand Theft Auto V",
       "started_at": "2026-12-20T13:48:10Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_les_i7-{width}x{height}.jpg"
@@ -1068,8 +1060,8 @@
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/0944bc5c-b13d-4b0c-b353-015692e9d252-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/sakeshiro_rei",
       "is_live": true,
-      "title": "【飲酒】M-1の決勝を見てます",
-      "game_name": "Just Chatting",
+      "title": "【飲酒】M-1の決勝を見てます→valo",
+      "game_name": "VALORANT",
       "started_at": "2026-12-20T12:36:44Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakeshiro_rei-{width}x{height}.jpg"
     },
