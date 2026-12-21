@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T20:46:27+09:00",
+  "updated_at": "2026-12-21T20:51:31+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -201,7 +201,11 @@
       "display_name": "千紫万紅",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/29efe5ed-d291-429c-bee8-eca3cb5f3335-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/senshi_bankou",
-      "is_live": false
+      "is_live": true,
+      "title": "【#SUNRISETOWN】華陽 翡翠２日目「異邦人の捜しもの」【千紫万紅】",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-12-21T11:48:51Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_senshi_bankou-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -781,7 +785,11 @@
       "display_name": "Les_i7",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/51588f68-3aee-40b5-8ee6-fcf0d4cf23ea-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/les_i7",
-      "is_live": false
+      "is_live": true,
+      "title": "【Sunrise】Day9 新人来るらしい",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-12-21T11:47:46Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_les_i7-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
