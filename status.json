@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T20:16:28+09:00",
+  "updated_at": "2026-12-22T20:36:29+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -765,7 +765,11 @@
       "display_name": "Les_i7",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/51588f68-3aee-40b5-8ee6-fcf0d4cf23ea-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/les_i7",
-      "is_live": false
+      "is_live": true,
+      "title": "【Sunrise】Day10 もうヘリは引退ですかね...ふぉふぉふぉ",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-12-22T11:35:01Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_les_i7-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -968,7 +972,7 @@
       "is_live": true,
       "title": "【#Katacity】狼が警察を頑張るお話 捜査一課編 #4",
       "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-22T11:13:45Z",
+      "started_at": "2026-12-22T11:28:16Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_setukaimaboku-{width}x{height}.jpg"
     },
     {
