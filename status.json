@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T21:56:26+09:00",
+  "updated_at": "2026-12-23T22:06:25+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -943,7 +943,11 @@
       "display_name": "エスカブイ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/dd0b99e8-df1f-4ff6-a221-5f5c43ab932a-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/esukanoo",
-      "is_live": false
+      "is_live": true,
+      "title": "OW配信 リオグラメンバーとやります。一人だけ寝坊中",
+      "game_name": "Overwatch",
+      "started_at": "2026-12-23T13:04:57Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_esukanoo-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -973,7 +977,11 @@
       "display_name": "還路くがな",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/7d942085-c1a9-41e8-a2d0-58387befded2-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/kugana00",
-      "is_live": false
+      "is_live": true,
+      "title": "【FF14/ © SQUARE ENIX 】若葉組#10 紅蓮に向けて",
+      "game_name": "FINAL FANTASY XIV ONLINE",
+      "started_at": "2026-12-23T13:01:44Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kugana00-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
