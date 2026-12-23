@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T00:06:34+09:00",
+  "updated_at": "2026-12-24T00:16:29+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -743,11 +743,7 @@
       "display_name": "御神オルム",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/3d7a9283-a65e-473f-b501-70a6fd3d6b81-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/murasaki_orumu",
-      "is_live": true,
-      "title": "【VSTCity】メカニックの役割とは＃４占い師系Vtuber/御神オルム】",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-23T10:59:59Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mikami_orumu-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -961,11 +957,7 @@
       "display_name": "還路くがな",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/7d942085-c1a9-41e8-a2d0-58387befded2-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/kugana00",
-      "is_live": true,
-      "title": "【FF14/ © SQUARE ENIX 】若葉組#10 紅蓮に向けて",
-      "game_name": "FINAL FANTASY XIV ONLINE",
-      "started_at": "2026-12-23T13:01:44Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kugana00-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
