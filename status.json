@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T23:46:24+09:00",
+  "updated_at": "2026-12-24T00:01:24+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -309,11 +309,7 @@
       "display_name": "おぱんおじさん",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/225c9ba6-965e-4e35-90cc-4f6edb019162-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/opan_tyuu2",
-      "is_live": true,
-      "title": "【BorderTowns】新しい街😇【9日目】",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-23T12:07:42Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_opan_tyuu2-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -453,7 +449,7 @@
       "channel_url": "https://www.twitch.tv/ohigames14",
       "is_live": true,
       "title": "【しーじ】よっす、今日もめんばーと。もりログから配信！！",
-      "game_name": "NBA 2K27",
+      "game_name": "Rainbow Six Siege",
       "started_at": "2026-12-23T14:42:05Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ohigames14-{width}x{height}.jpg"
     },
@@ -1053,7 +1049,7 @@
       "channel_url": "https://www.twitch.tv/sakeshiro_rei",
       "is_live": true,
       "title": "【飲酒】雑談メイヘム、明日はクリぼっち",
-      "game_name": "League of Legends",
+      "game_name": "Apex Legends",
       "started_at": "2026-12-23T13:45:06Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakeshiro_rei-{width}x{height}.jpg"
     },
