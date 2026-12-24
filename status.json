@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T23:02:11+09:00",
+  "updated_at": "2026-12-24T23:07:10+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -267,7 +267,11 @@
       "display_name": "ヨシポン_ココいま",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/f79ca048-8f90-4e9b-b3d1-94ef2d64e6b4-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/yoshipon9",
-      "is_live": false
+      "is_live": true,
+      "title": "【#bo2】数年ぶりにやって行く！",
+      "game_name": "Call of Duty: Black Ops II",
+      "started_at": "2026-12-24T14:03:04Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yoshipon9-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -1065,11 +1069,7 @@
       "display_name": "かけたやん",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e7b767c7-a93c-4adc-8285-6ba12768b0be-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/tayannn17",
-      "is_live": true,
-      "title": "【AVALON PV】2日目 クリスマスは平日です【音夢 澪那】",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-24T13:24:33Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tayannn17-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
