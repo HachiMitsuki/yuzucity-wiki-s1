@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T21:02:10+09:00",
+  "updated_at": "2026-12-24T21:07:11+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -133,7 +133,11 @@
       "display_name": "こゆきくん",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/524473b5-a2a9-4fdf-b92f-91dc01ca8a26-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/nix_yuki0",
-      "is_live": false
+      "is_live": true,
+      "title": "【Sunrise Town】綿雪ニアの物語 Day１７",
+      "game_name": "Grand Theft Auto VI",
+      "started_at": "2026-12-24T12:02:26Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nix_yuki0-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -426,7 +430,7 @@
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e3dae5ce-b02a-4982-94a3-ce4aa72fd971-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/koruuna",
       "is_live": true,
-      "title": "【雑談】視聴者参加型雑談配信 荒らしはやめてね",
+      "title": "【雑談】視聴者参加型雑談配信",
       "game_name": "Just Chatting",
       "started_at": "2026-12-24T12:00:33Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_koruuna-{width}x{height}.jpg"
