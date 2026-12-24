@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T01:27:04+09:00",
+  "updated_at": "2026-12-25T01:52:03+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -431,11 +431,7 @@
       "display_name": "はまりんさん",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/b26b567e-06c1-41eb-83f6-fb7d0bd3e9fd-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/ohigames14",
-      "is_live": true,
-      "title": "【しーじ】くりぼっちで悪かったな。もりログから配信！！",
-      "game_name": "Rainbow Six Siege",
-      "started_at": "2026-12-24T14:40:13Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ohigames14-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -907,7 +903,11 @@
       "display_name": "DMist",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/c0201d41-ab75-4616-bceb-008327d13471-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/dmist",
-      "is_live": false
+      "is_live": true,
+      "title": "Merry Max'mus",
+      "game_name": "Le Mans Ultimate",
+      "started_at": "2026-12-24T16:47:48Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dmist-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
