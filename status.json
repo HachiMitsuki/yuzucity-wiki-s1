@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T19:02:06+09:00",
+  "updated_at": "2026-12-24T19:07:05+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -931,7 +931,11 @@
       "display_name": "テキーラのカイさん",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/2a57578e-4f83-40f3-b286-65f016ea6538-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/gryokan",
-      "is_live": false
+      "is_live": true,
+      "title": "GTA５ Sunrise Town１8日目 クリスマスイブだって！ならやることは1つだよねｗｗｗ",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-12-24T10:01:55Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_gryokan-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
