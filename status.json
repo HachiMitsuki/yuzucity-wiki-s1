@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T22:01:25+09:00",
+  "updated_at": "2026-12-25T22:21:23+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -789,7 +789,11 @@
       "display_name": "Les_i7",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/51588f68-3aee-40b5-8ee6-fcf0d4cf23ea-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/les_i7",
-      "is_live": false
+      "is_live": true,
+      "title": "【Sunrise】Day12 クリスマスだぁ！",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-12-25T13:17:31Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_les_i7-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -925,8 +929,8 @@
       "channel_url": "https://www.twitch.tv/dmist",
       "is_live": true,
       "title": "Merry Max'mus",
-      "game_name": "AION 2",
-      "started_at": "2026-12-25T12:55:33Z",
+      "game_name": "Counter-Strike",
+      "started_at": "2026-12-25T13:15:26Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dmist-{width}x{height}.jpg"
     },
     {
