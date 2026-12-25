@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T08:46:14+09:00",
+  "updated_at": "2026-12-25T11:36:17+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -899,11 +899,7 @@
       "display_name": "aoto_hiiragi",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/a7a6c003-30ed-4a6e-91c3-896dcd6bf304-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/aoto_hiiragi",
-      "is_live": true,
-      "title": "クリスマスらしいけど関係なしに寝れんからほぼ初見バイオヴィレッジ Part4（バイオハザード ヴィレッジ）",
-      "game_name": "Resident Evil Village",
-      "started_at": "2026-12-24T20:31:06Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aoto_hiiragi-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
