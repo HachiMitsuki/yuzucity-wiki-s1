@@ -1,0 +1,8 @@
+{
+  // s1.yuzucity.com の設定。出すときは、このフォルダで `wrangler pages deploy --branch master`。
+  // 秘密の値 SITE_WRITE_KEY は Cloudflare 側だけに置く（ここには書かない）。
+  "name": "yuzucity-wiki-s1",
+  "compatibility_date": "2026-07-28",
+  "pages_build_output_dir": ".",
+  "kv_namespaces": [{ "binding": "SITE_DATA", "id": "2e64e879c1914a48b7e81618661b05b3" }]
+}

@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "include": [
+    "/api/ingest/*",
+    "/status.json",
+    "/clips.json",
+    "/socials.json",
+    "/search-index.json",
+    "/news",
+    "/updates",
+    "/commands",
+    "/guide",
+    "/terms",
+    "/job-crime",
+    "/job-doctor",
+    "/job-ems",
+    "/job-food",
+    "/job-mechanic",
+    "/job-pd",
+    "/rules-crime",
+    "/rules-doctor",
+    "/rules-ems",
+    "/rules-food",
+    "/rules-gang",
+    "/rules-general",
+    "/rules-mechanic",
+    "/rules-pd"
+  ],
+  "exclude": []
+}
