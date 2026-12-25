@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T00:06:21+09:00",
+  "updated_at": "2026-12-26T00:11:20+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -223,11 +223,7 @@
       "display_name": "makotomo_twitch",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/0a2ef1b9-5416-4066-b346-dd181f875d54-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/makotomo_twitch",
-      "is_live": true,
-      "title": "【雑談】クリぼっちデュオ配信/ちくちゅう,コメントそれが俺たちへのクリスマスプレゼント",
-      "game_name": "",
-      "started_at": "2026-12-25T13:43:07Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_makotomo_twitch-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
