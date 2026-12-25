@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T22:21:23+09:00",
+  "updated_at": "2026-12-25T22:26:22+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -151,7 +151,11 @@
       "display_name": "トンちゃんねる",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ff8c73d2-0fa0-43e6-b8bd-0e6deb8b210e-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/tonpuson_84",
-      "is_live": false
+      "is_live": true,
+      "title": "［Mocha City］Day4 メリークリスマス！",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-12-25T13:23:45Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tonpuson_84-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -767,7 +771,7 @@
       "channel_url": "https://www.twitch.tv/veryiplu",
       "is_live": true,
       "title": "〖顔出し〗Merry xmas！！！",
-      "game_name": "IRL",
+      "game_name": "Just Chatting",
       "started_at": "2026-12-25T10:57:55Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_veryiplu-{width}x{height}.jpg"
     },
