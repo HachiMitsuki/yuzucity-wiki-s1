@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T00:41:20+09:00",
+  "updated_at": "2026-12-26T00:46:19+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -20,8 +20,8 @@
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/a23ac480-cb79-4ee4-abd7-6e84d669fa86-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/yuzuki_pooh",
       "is_live": true,
-      "title": "[VALO] クリスマスカスタム 参加するお",
-      "game_name": "VALORANT",
+      "title": "[TSTCity] 記憶をもとめて day1",
+      "game_name": "Grand Theft Auto V",
       "started_at": "2026-12-25T12:55:54Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yuzuki_pooh-{width}x{height}.jpg"
     },
@@ -499,11 +499,7 @@
       "display_name": "黒夏クロ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/da704d4c-c97d-4a2b-bd3a-91dbbfd451d7-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/kuronatu_3367",
-      "is_live": true,
-      "title": "【FRIEND CITY #6】サンタ署長日記",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-25T10:24:17Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kuronatu_3367-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -1043,11 +1039,7 @@
       "display_name": "酒白ﾚｲ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/0944bc5c-b13d-4b0c-b353-015692e9d252-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/sakeshiro_rei",
-      "is_live": true,
-      "title": "【飲酒】クリぼっち",
-      "game_name": "PlateUp!",
-      "started_at": "2026-12-25T13:50:01Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakeshiro_rei-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
