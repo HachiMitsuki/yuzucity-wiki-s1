@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T20:36:22+09:00",
+  "updated_at": "2026-12-25T20:46:23+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -903,11 +903,7 @@
       "display_name": "DMist",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/c0201d41-ab75-4616-bceb-008327d13471-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/dmist",
-      "is_live": true,
-      "title": "Merry Max'mus",
-      "game_name": "VALORANT",
-      "started_at": "2026-12-25T09:04:40Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dmist-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -972,7 +968,7 @@
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/2a57578e-4f83-40f3-b286-65f016ea6538-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/gryokan",
       "is_live": true,
-      "title": "GTA５ Sunrise Town１8日目 クリスマスイブだって！ならやることは1つだよねｗｗｗ",
+      "title": "GTA５ Sunrise Town１9日目",
       "game_name": "Grand Theft Auto V",
       "started_at": "2026-12-25T10:08:52Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_gryokan-{width}x{height}.jpg"
