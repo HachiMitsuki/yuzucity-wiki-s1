@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T21:56:22+09:00",
+  "updated_at": "2026-12-25T22:01:25+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -19,7 +19,11 @@
       "display_name": "柚稀ぷー",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/a23ac480-cb79-4ee4-abd7-6e84d669fa86-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/yuzuki_pooh",
-      "is_live": false
+      "is_live": true,
+      "title": "[VALO] クリスマスカスタム 参加するお",
+      "game_name": "VALORANT",
+      "started_at": "2026-12-25T12:55:54Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yuzuki_pooh-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -921,7 +925,7 @@
       "channel_url": "https://www.twitch.tv/dmist",
       "is_live": true,
       "title": "Merry Max'mus",
-      "game_name": "VALORANT",
+      "game_name": "AION 2",
       "started_at": "2026-12-25T12:55:33Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dmist-{width}x{height}.jpg"
     },
