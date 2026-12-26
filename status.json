@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T22:41:22+09:00",
+  "updated_at": "2026-12-26T22:56:23+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -23,11 +23,7 @@
       "display_name": "柚稀ぷー",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/a23ac480-cb79-4ee4-abd7-6e84d669fa86-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/yuzuki_pooh",
-      "is_live": true,
-      "title": "[LOL] 初心者LOLカスタム 本番！ 楽しみながら勝つぞい",
-      "game_name": "League of Legends",
-      "started_at": "2026-12-26T11:09:07Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yuzuki_pooh-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -289,7 +285,11 @@
       "display_name": "tosshi2532",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ed91c879-ec3a-4fb5-9376-e1e6b4a42404-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/tosshi2532",
-      "is_live": false
+      "is_live": true,
+      "title": "【Bad Beat City】さぁ今回は何になるかなー #1",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-12-26T13:53:11Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tosshi2532-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
