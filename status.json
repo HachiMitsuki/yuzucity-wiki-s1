@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T20:31:22+09:00",
+  "updated_at": "2026-12-26T20:36:22+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -153,7 +153,11 @@
       "display_name": "こゆきくん",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/524473b5-a2a9-4fdf-b92f-91dc01ca8a26-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/nix_yuki0",
-      "is_live": false
+      "is_live": true,
+      "title": "【Sunrise Town】綿雪ニアの物語 Day１８",
+      "game_name": "Grand Theft Auto VI",
+      "started_at": "2026-12-26T11:31:20Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nix_yuki0-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -403,7 +407,11 @@
       "display_name": "live_zer0",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/6e4d821e-d3fb-4538-ab7d-db54c2bf8f04-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/live_zer0",
-      "is_live": false
+      "is_live": true,
+      "title": "VALOやる ワイプ終わったらタルコフに変更！",
+      "game_name": "VALORANT",
+      "started_at": "2026-12-26T11:32:35Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_live_zer0-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
