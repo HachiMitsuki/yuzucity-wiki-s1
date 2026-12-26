@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T22:56:23+09:00",
+  "updated_at": "2026-12-26T23:01:23+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -468,7 +468,7 @@
       "is_live": true,
       "title": "【#VALORANT】センチネルに魂をささげる物語",
       "game_name": "VALORANT",
-      "started_at": "2026-12-26T12:10:54Z",
+      "started_at": "2026-12-26T14:00:12Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_koruuna-{width}x{height}.jpg"
     },
     {
@@ -517,11 +517,7 @@
       "display_name": "ももたろうさん",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e963178f-1359-427c-864a-23aaeb8d383b-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/momotarou_vt",
-      "is_live": true,
-      "title": "【APEX】E･A･Cカスタムスクリム！w/ルナc、きむ【ももたろう】",
-      "game_name": "Apex",
-      "started_at": "2026-12-26T12:26:04Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_momotarou_vt-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -979,11 +975,7 @@
       "display_name": "エスカブイ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/dd0b99e8-df1f-4ff6-a221-5f5c43ab932a-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/esukanoo",
-      "is_live": true,
-      "title": "VALORANT配信 クレアさんの鯖のメンバーの人たちとエンジョイVALOカスタム",
-      "game_name": "VALORANT",
-      "started_at": "2026-12-26T11:51:01Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_esukanoo-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
