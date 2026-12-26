@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T19:31:20+09:00",
+  "updated_at": "2026-12-26T19:41:21+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -373,7 +373,11 @@
       "display_name": "よっしー_チャンネル",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/3bf06365-99cb-410c-aedd-d1a243de45b6-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/channel_yoshi",
-      "is_live": false
+      "is_live": true,
+      "title": "【テイルズオブジアビス】#2 リメイクが決まったので生まれてきた意味を知りに行く【ネタバレ有】",
+      "game_name": "Tales of the Abyss",
+      "started_at": "2026-12-26T10:38:17Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_channel_yoshi-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -903,7 +907,11 @@
       "display_name": "DMist",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/c0201d41-ab75-4616-bceb-008327d13471-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/dmist",
-      "is_live": false
+      "is_live": true,
+      "title": "And a happy new year",
+      "game_name": "Counter-Strike",
+      "started_at": "2026-12-26T10:40:38Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dmist-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
