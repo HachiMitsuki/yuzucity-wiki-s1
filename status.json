@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T21:16:23+09:00",
+  "updated_at": "2026-12-27T21:41:24+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -491,11 +491,7 @@
       "display_name": "黒夏クロ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/da704d4c-c97d-4a2b-bd3a-91dbbfd451d7-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/kuronatu_3367",
-      "is_live": true,
-      "title": "DLCブルックリン＋街ブラ服集め",
-      "game_name": "Tom Clancy's The Division 2",
-      "started_at": "2026-12-27T09:28:21Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kuronatu_3367-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -829,7 +825,11 @@
       "display_name": "もみじるな",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/a1421fa9-f6b6-4e86-b9c4-b7b7978db81b-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/lunamomizi",
-      "is_live": false
+      "is_live": true,
+      "title": "【#BorderTowns】Season4Day11【GTARP】",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-12-27T12:39:57Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lunamomizi-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -1045,11 +1045,7 @@
       "display_name": "かけたやん",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e7b767c7-a93c-4adc-8285-6ba12768b0be-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/tayannn17",
-      "is_live": true,
-      "title": "【FRONTIRE CITY】3日目 犯罪解禁!?!?【綴月たや】",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-27T11:34:55Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tayannn17-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
