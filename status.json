@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T04:21:13+09:00",
+  "updated_at": "2026-12-28T04:26:13+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -587,11 +587,7 @@
       "display_name": "nabisco_ritz",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ff891d94-6a27-4f6e-9792-168a596d7a4a-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/nabisco_ritz",
-      "is_live": true,
-      "title": "【Arknights:Endfield】今年最後の週末管理人業務【ゲーム雑談】",
-      "game_name": "ARKNIGHTS: ENDFIELD",
-      "started_at": "2026-12-27T16:46:08Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nabisco_ritz-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -931,11 +927,7 @@
       "display_name": "テキーラのカイさん",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/2a57578e-4f83-40f3-b286-65f016ea6538-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/gryokan",
-      "is_live": true,
-      "title": "GTA５ Sunrise Town21日目 カジノイベント当日、盛り上がってくれるかな？",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-27T10:21:46Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_gryokan-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
