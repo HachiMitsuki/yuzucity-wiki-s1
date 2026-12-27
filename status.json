@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T21:01:25+09:00",
+  "updated_at": "2026-12-27T21:06:22+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -53,11 +53,7 @@
       "display_name": "おりとさん",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/459c6aa1-2ad3-482c-b417-2dfc29e03d68-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/frcl_orito",
-      "is_live": true,
-      "title": "カレー。作っている。",
-      "game_name": "Just Chatting",
-      "started_at": "2026-12-27T11:26:26Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_frcl_orito-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -1027,7 +1023,11 @@
       "display_name": "氷見谷シロ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/073b3472-5277-43a9-b46f-133944f47007-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/himiya_shiro",
-      "is_live": false
+      "is_live": true,
+      "title": "【#schedule1】#7 今回はどんなチルと逢えるかな～【氷見谷しろ/新人Vtuber】",
+      "game_name": "Schedule I",
+      "started_at": "2026-12-27T12:00:56Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_himiya_shiro-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
