@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T22:06:22+09:00",
+  "updated_at": "2026-12-28T22:31:23+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -50,8 +50,8 @@
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/459c6aa1-2ad3-482c-b417-2dfc29e03d68-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/frcl_orito",
       "is_live": true,
-      "title": "スパカス続き。",
-      "game_name": "Supermarket Chaos",
+      "title": "スパカス続き。→スクラップスクラップ",
+      "game_name": "SCRAPSCRAP",
       "started_at": "2026-12-28T12:28:11Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_frcl_orito-{width}x{height}.jpg"
     },
@@ -751,7 +751,11 @@
       "display_name": "御神オルム",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/3d7a9283-a65e-473f-b501-70a6fd3d6b81-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/murasaki_orumu",
-      "is_live": false
+      "is_live": true,
+      "title": "【VSTCity】仕事開始・・・？＃6【占い師系Vtuber/御神オルム】",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-12-28T13:26:34Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mikami_orumu-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
