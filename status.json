@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T01:56:17+09:00",
+  "updated_at": "2026-12-29T02:06:16+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -49,11 +49,7 @@
       "display_name": "おりとさん",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/459c6aa1-2ad3-482c-b417-2dfc29e03d68-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/frcl_orito",
-      "is_live": true,
-      "title": "スパカス続き。→スクラップスクラップ",
-      "game_name": "SCRAPSCRAP",
-      "started_at": "2026-12-28T12:28:11Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_frcl_orito-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -311,11 +307,7 @@
       "display_name": "ネスタゆぅ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/b3c1eed7-6cd6-4ce3-891d-91a7c3ac3a3e-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/nestayuu59",
-      "is_live": true,
-      "title": "【VSTCity】 7日目！金策金策！",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-28T12:37:37Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nestayuu59-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -557,11 +549,7 @@
       "display_name": "しょこらんらん",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/83a73518-307e-4d36-96d7-ecfdf09a372a-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/syokoraaan_channel",
-      "is_live": true,
-      "title": "初めてのPD編！#9 初見◎雑談◎ROM◎ 【#GTAV】#VSTCity",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-28T11:20:36Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_syokoraaan_channel-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -736,7 +724,7 @@
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/3d7a9283-a65e-473f-b501-70a6fd3d6b81-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/murasaki_orumu",
       "is_live": true,
-      "title": "【VSTCity】仕事開始・・・？＃6【占い師系Vtuber/御神オルム】",
+      "title": "【BatBeatCity】色々するよ＃３【占い師系Vtuber/御神オルム】",
       "game_name": "Grand Theft Auto V",
       "started_at": "2026-12-28T13:26:34Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mikami_orumu-{width}x{height}.jpg"
@@ -1023,11 +1011,7 @@
       "display_name": "酒白ﾚｲ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/0944bc5c-b13d-4b0c-b353-015692e9d252-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/sakeshiro_rei",
-      "is_live": true,
-      "title": "【飲酒】恐怖のゲーム再び",
-      "game_name": "Escape from Tarkov",
-      "started_at": "2026-12-28T14:58:32Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakeshiro_rei-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
