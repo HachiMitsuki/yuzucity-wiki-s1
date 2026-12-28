@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T21:26:22+09:00",
+  "updated_at": "2026-12-28T21:31:23+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -50,9 +50,9 @@
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/459c6aa1-2ad3-482c-b417-2dfc29e03d68-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/frcl_orito",
       "is_live": true,
-      "title": "シーズンじゃないまったりタルコフPvE",
-      "game_name": "Escape from Tarkov",
-      "started_at": "2026-12-28T09:08:26Z",
+      "title": "スパカス続き。",
+      "game_name": "Supermarket Chaos",
+      "started_at": "2026-12-28T12:28:11Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_frcl_orito-{width}x{height}.jpg"
     },
     {
@@ -311,7 +311,11 @@
       "display_name": "ネスタゆぅ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/b3c1eed7-6cd6-4ce3-891d-91a7c3ac3a3e-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/nestayuu59",
-      "is_live": false
+      "is_live": true,
+      "title": "【VSTCity】 7日目！金策金策！",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-12-28T12:30:24Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nestayuu59-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -391,11 +395,7 @@
       "display_name": "クレイジーパンダ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/3ea4c9c7-58a4-4c83-b171-14f573ce6f91-profile_image-300x300.jpeg",
       "channel_url": "https://www.twitch.tv/karagenki0011",
-      "is_live": true,
-      "title": "【Rust】ひたすらファームなんだよなー",
-      "game_name": "Rust",
-      "started_at": "2026-12-28T06:25:01Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_crazypanda_0011-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
