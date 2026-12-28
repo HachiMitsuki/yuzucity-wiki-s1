@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T21:36:21+09:00",
+  "updated_at": "2026-12-28T21:46:22+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -314,7 +314,7 @@
       "is_live": true,
       "title": "【VSTCity】 7日目！金策金策！",
       "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-28T12:30:24Z",
+      "started_at": "2026-12-28T12:37:37Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nestayuu59-{width}x{height}.jpg"
     },
     {
@@ -645,11 +645,7 @@
       "display_name": "shoo_go",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/7befca59-e7dd-4df5-9b76-5f96a3c3f5b8-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/shoo_go",
-      "is_live": true,
-      "title": "【TFT】外は寒いのおとなしく家でTFT",
-      "game_name": "Teamfight Tactics",
-      "started_at": "2026-12-28T08:45:15Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_shoo_go-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
