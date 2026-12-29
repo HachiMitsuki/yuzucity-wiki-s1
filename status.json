@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T22:31:23+09:00",
+  "updated_at": "2026-12-29T22:36:20+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -145,7 +145,7 @@
       "channel_url": "https://www.twitch.tv/tonpuson_84",
       "is_live": true,
       "title": "［Mocha City］Day5 犯罪いっぱいする 人と交流する",
-      "game_name": "Apex Legends",
+      "game_name": "Grand Theft Auto V",
       "started_at": "2026-12-29T12:43:28Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tonpuson_84-{width}x{height}.jpg"
     },
@@ -387,11 +387,7 @@
       "display_name": "live_zer0",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/6e4d821e-d3fb-4538-ab7d-db54c2bf8f04-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/live_zer0",
-      "is_live": true,
-      "title": "タルコフ頑張るぞ～～～！",
-      "game_name": "Escape from Tarkov",
-      "started_at": "2026-12-29T12:36:58Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_live_zer0-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
