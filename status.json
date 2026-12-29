@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T01:56:16+09:00",
+  "updated_at": "2026-12-30T02:06:16+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -319,11 +319,7 @@
       "display_name": "ネスタゆぅ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/b3c1eed7-6cd6-4ce3-891d-91a7c3ac3a3e-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/nestayuu59",
-      "is_live": true,
-      "title": "【VSTCity】 8日目！犯罪やるぞー！",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-29T13:43:41Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nestayuu59-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -561,11 +557,7 @@
       "display_name": "しょこらんらん",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/83a73518-307e-4d36-96d7-ecfdf09a372a-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/syokoraaan_channel",
-      "is_live": true,
-      "title": "チャンネル登録100人増える夢見た！！！！拾うからコメントかもーーーん！！#10 初見◎雑談◎ROM◎ 【#GTAV】#VSTCity",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-29T10:00:04Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_syokoraaan_channel-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
