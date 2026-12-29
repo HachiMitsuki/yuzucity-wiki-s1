@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T18:41:17+09:00",
+  "updated_at": "2026-12-29T19:01:18+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -189,7 +189,11 @@
       "display_name": "千紫万紅",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/29efe5ed-d291-429c-bee8-eca3cb5f3335-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/senshi_bankou",
-      "is_live": false
+      "is_live": true,
+      "title": "【#SUNRISETOWN】華陽 翡翠８日目「旅人の居場所」【千紫万紅】",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-12-29T09:56:01Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_senshi_bankou-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -529,7 +533,11 @@
       "display_name": "しょこらんらん",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/83a73518-307e-4d36-96d7-ecfdf09a372a-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/syokoraaan_channel",
-      "is_live": false
+      "is_live": true,
+      "title": "チャンネル登録100人増える夢見た！！！！拾うからコメントかもーーーん！！#10 初見◎雑談◎ROM◎ 【#GTAV】#VSTCity",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-12-29T10:00:04Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_syokoraaan_channel-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
