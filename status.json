@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T22:51:22+09:00",
+  "updated_at": "2026-12-29T23:26:20+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -212,7 +212,7 @@
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/0a2ef1b9-5416-4066-b346-dd181f875d54-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/makotomo_twitch",
       "is_live": true,
-      "title": "【VALORANT】一月末の大会に向けてリーダーと練習するよ/夢叶 瑞樹",
+      "title": "【VALORANT】一月末の大会に向けてリーダーと練習するよ/夢叶 瑞樹 利用さん",
       "game_name": "",
       "started_at": "2026-12-29T12:42:16Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_makotomo_twitch-{width}x{height}.jpg"
@@ -1039,7 +1039,11 @@
       "display_name": "酒白ﾚｲ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/0944bc5c-b13d-4b0c-b353-015692e9d252-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/sakeshiro_rei",
-      "is_live": false
+      "is_live": true,
+      "title": "【飲酒】ナイファー楽しいな",
+      "game_name": "Escape from Tarkov",
+      "started_at": "2026-12-29T14:21:46Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakeshiro_rei-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
