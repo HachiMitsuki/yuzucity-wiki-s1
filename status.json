@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T01:21:18+09:00",
+  "updated_at": "2026-12-31T01:26:18+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -443,11 +443,7 @@
       "display_name": "はまりんさん",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/b26b567e-06c1-41eb-83f6-fb7d0bd3e9fd-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/ohigames14",
-      "is_live": true,
-      "title": "【しーじ】話に来て。寂しいんで。あ、おそらく配信おさめ。もりログから配信！！",
-      "game_name": "Rainbow Six Siege",
-      "started_at": "2026-12-30T14:22:00Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ohigames14-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -731,11 +727,7 @@
       "display_name": "ラムダーク",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/1fc33f26-a838-4eb8-9927-0885b58f921c-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/rumd4rk_ttv",
-      "is_live": true,
-      "title": "【無所属/SOLO】2026年もお疲れ様でしたPart1",
-      "game_name": "Street Fighter 6",
-      "started_at": "2026-12-30T13:53:16Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rumd4rk_ttv-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -833,11 +825,7 @@
       "display_name": "もみじるな",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/a1421fa9-f6b6-4e86-b9c4-b7b7978db81b-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/lunamomizi",
-      "is_live": true,
-      "title": "【#WARDOGS】負け犬だってやってやる！【自由に遊ぶ】",
-      "game_name": "WARDOGS",
-      "started_at": "2026-12-30T12:59:51Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lunamomizi-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
