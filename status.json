@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T21:01:24+09:00",
+  "updated_at": "2026-12-30T21:06:22+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -413,7 +413,11 @@
       "display_name": "Kumish11",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/3074226c-9264-41f6-968d-83cd1b3654ca-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/kumish11",
-      "is_live": false
+      "is_live": true,
+      "title": "GGMG忘年会！",
+      "game_name": "OUTLiER",
+      "started_at": "2026-12-30T12:02:03Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kumish11-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
