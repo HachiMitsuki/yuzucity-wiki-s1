@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T03:21:15+09:00",
+  "updated_at": "2026-12-31T03:31:15+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -591,11 +591,7 @@
       "display_name": "nabisco_ritz",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ff891d94-6a27-4f6e-9792-168a596d7a4a-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/nabisco_ritz",
-      "is_live": true,
-      "title": "【EFT:PVE】年末タルコフゲーミング【ゲーム雑談】",
-      "game_name": "Escape from Tarkov",
-      "started_at": "2026-12-30T13:57:15Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nabisco_ritz-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -745,11 +741,7 @@
       "display_name": "Les_i7",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/51588f68-3aee-40b5-8ee6-fcf0d4cf23ea-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/les_i7",
-      "is_live": true,
-      "title": "【Sunrise】Day16 雪解けたって!",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-30T12:17:43Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_les_i7-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
