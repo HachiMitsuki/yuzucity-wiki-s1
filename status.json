@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T22:11:22+09:00",
+  "updated_at": "2026-12-30T22:16:24+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -245,7 +245,11 @@
       "display_name": "鈴音しのり",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/6a8b5cd7-f2a6-488f-8777-5c65f2bbdd11-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/suzune4nori",
-      "is_live": false
+      "is_live": true,
+      "title": "【SUNRISE TOWN S2 #17】ややこしそうな一日...【久遠 静莉】",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-12-30T13:12:46Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_suzune4nori-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -1043,11 +1047,7 @@
       "display_name": "氷見谷シロ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/073b3472-5277-43a9-b46f-133944f47007-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/himiya_shiro",
-      "is_live": true,
-      "title": "【#アングラ】#5 今年最後のアングラ！【氷見谷しろ/新人Vtuber】",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-30T10:25:46Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_himiya_shiro-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
