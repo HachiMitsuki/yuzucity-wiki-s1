@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T23:01:22+09:00",
+  "updated_at": "2026-12-30T23:11:20+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -342,7 +342,7 @@
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/fbe6e87f-adf1-47af-b368-1609dcf473d1-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/soranagishigure",
       "is_live": true,
-      "title": "APEXをやっていくよっ！配信納め？",
+      "title": "APEX今日で配信納め??",
       "game_name": "Apex Legends",
       "started_at": "2026-12-30T13:09:25Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_soranagishiu-{width}x{height}.jpg"
@@ -429,11 +429,7 @@
       "display_name": "Kumish11",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/3074226c-9264-41f6-968d-83cd1b3654ca-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/kumish11",
-      "is_live": true,
-      "title": "GGMG忘年会！",
-      "game_name": "OUTLiER",
-      "started_at": "2026-12-30T12:02:03Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kumish11-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
