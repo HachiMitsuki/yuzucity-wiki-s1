@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T22:56:26+09:00",
+  "updated_at": "2026-12-31T23:01:21+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -1007,7 +1007,11 @@
       "display_name": "氷見谷シロ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/073b3472-5277-43a9-b46f-133944f47007-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/himiya_shiro",
-      "is_live": false
+      "is_live": true,
+      "title": "【#雑談】今年最後まで一緒に年越し飲み会しよ～【氷見谷しろ/新人Vtuber】",
+      "game_name": "Just Chatting",
+      "started_at": "2026-12-31T13:56:56Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_himiya_shiro-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -1041,7 +1045,11 @@
       "display_name": "水瀬しんじ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/28aa02ec-5a88-40a5-82e3-4ea0ab6abe57-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/minaseshinji",
-      "is_live": false
+      "is_live": true,
+      "title": "【ストグラFV_Casual】DAY115💧水瀬悠里のお散歩日記💧年越し配信する！０時なったら６時起きだから寝る！！",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2026-12-31T13:59:35Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_minaseshinji-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
