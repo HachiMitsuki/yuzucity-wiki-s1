@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T00:11:21+09:00",
+  "updated_at": "2027-01-01T00:26:20+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -139,11 +139,7 @@
       "display_name": "トンちゃんねる",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ff8c73d2-0fa0-43e6-b8bd-0e6deb8b210e-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/tonpuson_84",
-      "is_live": true,
-      "title": "［Mocha City］LastDay 今年もお世話になりました。来年もよろしくお願いします！",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-31T10:59:41Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tonpuson_84-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -218,7 +214,7 @@
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/e23d1386-5caa-4260-9f74-98bf671f4808-profile_image-300x300.jpeg",
       "channel_url": "https://www.twitch.tv/error__twitch",
       "is_live": true,
-      "title": "【ApexLegends】年越し配信！withリトマ、まるかず",
+      "title": "【ApexLegends】あけおめ！withリトマ、まるかず",
       "game_name": "Apex Legends",
       "started_at": "2026-12-31T12:01:28Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_error__twitch-{width}x{height}.jpg"
@@ -1053,11 +1049,7 @@
       "display_name": "水瀬しんじ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/28aa02ec-5a88-40a5-82e3-4ea0ab6abe57-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/minaseshinji",
-      "is_live": true,
-      "title": "【ストグラFV_Casual】DAY115💧水瀬悠里のお散歩日記💧年越し配信する！０時なったら６時起きだから寝る！！",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-31T13:59:35Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_minaseshinji-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
