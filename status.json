@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T22:26:22+09:00",
+  "updated_at": "2026-12-31T22:36:22+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -215,11 +215,7 @@
       "display_name": "makotomo_twitch",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/0a2ef1b9-5416-4066-b346-dd181f875d54-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/makotomo_twitch",
-      "is_live": true,
-      "title": "【雑談】年越しまでもう少し一年振り返りながらいろんなゲームする。APEX→valorant→スマブラSP→スプラ3",
-      "game_name": "",
-      "started_at": "2026-12-31T11:36:46Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_makotomo_twitch-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -1029,7 +1025,7 @@
       "channel_url": "https://www.twitch.tv/sakeshiro_rei",
       "is_live": true,
       "title": "【飲酒】ふるさと納税駆け込み寺",
-      "game_name": "Just Chatting",
+      "game_name": "Escape from Tarkov",
       "started_at": "2026-12-31T12:46:45Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakeshiro_rei-{width}x{height}.jpg"
     },
