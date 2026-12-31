@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T21:31:20+09:00",
+  "updated_at": "2026-12-31T21:36:21+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -535,7 +535,11 @@
       "display_name": "たくるす",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/28ee9b13-57e0-4828-9b2c-e7b126775c20-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/takurusu8",
-      "is_live": false
+      "is_live": true,
+      "title": "【 Minecraft | #ねおクラ2nd 】 #104 今年の年越しはねおクラでマイクラ | たくるす【初見さん・コメント・ROM専大歓迎・JP/EN】",
+      "game_name": "Minecraft",
+      "started_at": "2026-12-31T12:32:53Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_takurusu8-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -635,11 +639,7 @@
       "display_name": "甘噛あしゅりぃ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/71aecd1b-b9fb-47f1-b2ac-2f11462a2604-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/ashnyaaaaan",
-      "is_live": true,
-      "title": "[朝活] 百鬼めんばーで面白そうなげーむやってみる(一人寝落ち)🍀@ashnyaaaaan 🍭",
-      "game_name": "7 Days to Die",
-      "started_at": "2026-12-30T22:46:38Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ashnyaaaaan-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -926,7 +926,7 @@
       "is_live": true,
       "title": "GTA5配信 新しい街それは、【TST City 】黒羽 刹那(くろば せつな) Day2",
       "game_name": "Grand Theft Auto V",
-      "started_at": "2026-12-31T11:03:13Z",
+      "started_at": "2026-12-31T12:33:28Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_esukanoo-{width}x{height}.jpg"
     },
     {
