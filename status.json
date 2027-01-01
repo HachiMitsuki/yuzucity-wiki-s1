@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T20:16:17+09:00",
+  "updated_at": "2027-01-01T20:31:17+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -369,11 +369,7 @@
       "display_name": "よっしー_チャンネル",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/3bf06365-99cb-410c-aedd-d1a243de45b6-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/channel_yoshi",
-      "is_live": true,
-      "title": "【テイルズオブジアビス】#10 リメイクが決まったので生まれてきた意味を知りに行く【ネタバレ有】",
-      "game_name": "Tales of the Abyss",
-      "started_at": "2027-01-01T09:19:07Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_channel_yoshi-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -611,7 +607,11 @@
       "display_name": "nabisco_ritz",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/ff891d94-6a27-4f6e-9792-168a596d7a4a-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/nabisco_ritz",
-      "is_live": false
+      "is_live": true,
+      "title": "【EFT:PVE】タルコフ市でEMSが活動するようです【コラボ】@muishiki_jp",
+      "game_name": "Escape from Tarkov",
+      "started_at": "2027-01-01T11:26:26Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nabisco_ritz-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -941,7 +941,11 @@
       "display_name": "還路くがな",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/7d942085-c1a9-41e8-a2d0-58387befded2-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/kugana00",
-      "is_live": false
+      "is_live": true,
+      "title": "【#TSTCity /GTARP鯖】βの街に迷い込んだ幼稚園児はそこで何をする？",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2027-01-01T11:29:58Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kugana00-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -1031,7 +1035,11 @@
       "display_name": "六識ムイカ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/06c68d5b-931d-4919-b653-707df220edf5-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/muishiki_jp",
-      "is_live": false
+      "is_live": true,
+      "title": "YUZUEMS・EFT PvE",
+      "game_name": "Escape from Tarkov",
+      "started_at": "2027-01-01T11:26:20Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_muishiki_jp-{width}x{height}.jpg"
     },
     {
       "platform": "youtube",
