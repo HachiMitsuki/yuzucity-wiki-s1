@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T21:46:17+09:00",
+  "updated_at": "2027-01-01T21:56:17+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -69,7 +69,11 @@
       "display_name": "rukimafu",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/b810b381-0164-4158-a2a3-9a7eff9c6a39-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/rukimafu",
-      "is_live": false
+      "is_live": true,
+      "title": "【LoL】あけおめのとりあえずSoloQ",
+      "game_name": "League of Legends",
+      "started_at": "2027-01-01T12:55:40Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rukimafu-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -578,8 +582,8 @@
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/315a84fd-90c1-4dd8-8a98-7362cf5de213-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/inukuma_ryou",
       "is_live": true,
-      "title": "【 #ゼンゼロ 】あけおめデイリー 【#個人V #Vtuber 】",
-      "game_name": "Zenless Zone Zero",
+      "title": "【 #白銀の城 】あけおめデイリー 【#個人V #Vtuber 】",
+      "game_name": "Silver Palace",
       "started_at": "2027-01-01T08:01:51Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_inukuma_ryou-{width}x{height}.jpg"
     },
@@ -1015,11 +1019,7 @@
       "display_name": "氷見谷シロ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/073b3472-5277-43a9-b46f-133944f47007-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/himiya_shiro",
-      "is_live": true,
-      "title": "【#雑談】振り返りと目標！【氷見谷しろ/新人Vtuber】",
-      "game_name": "Just Chatting",
-      "started_at": "2027-01-01T12:24:22Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_himiya_shiro-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
