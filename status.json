@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T22:46:17+09:00",
+  "updated_at": "2027-01-01T22:51:17+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -829,11 +829,7 @@
       "display_name": "もみじるな",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/a1421fa9-f6b6-4e86-b9c4-b7b7978db81b-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/lunamomizi",
-      "is_live": true,
-      "title": "【#VRChat】新年早々VR世界でまったり過ごそう【雑枠】",
-      "game_name": "VRChat",
-      "started_at": "2027-01-01T12:06:04Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lunamomizi-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
