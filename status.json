@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T20:31:17+09:00",
+  "updated_at": "2027-01-01T21:06:17+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -188,7 +188,7 @@
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/6b469fac-930b-49bd-994d-466aeaab7710-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/manmarquina",
       "is_live": true,
-      "title": "あけましておめでとうございます配信と多分大型",
+      "title": "あけましておめでとうございます配信とクロスヘアーつけて３日目",
       "game_name": "Grand Theft Auto V",
       "started_at": "2027-01-01T09:54:06Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_manmarquina-{width}x{height}.jpg"
@@ -731,7 +731,11 @@
       "display_name": "御神オルム",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/3d7a9283-a65e-473f-b501-70a6fd3d6b81-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/murasaki_orumu",
-      "is_live": false
+      "is_live": true,
+      "title": "【初コラボ/REPO】新年早々、大人数コラボREPO【占い師系Vtuber/御神オルム】w/灰屋おうる、夢乃るあ、クランルージュ、ぴるぴん、みかんクマ、乃神アミィ総長",
+      "game_name": "R.E.P.O.",
+      "started_at": "2027-01-01T12:05:38Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mikami_orumu-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
