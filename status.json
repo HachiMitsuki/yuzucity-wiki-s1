@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T00:31:17+09:00",
+  "updated_at": "2027-01-02T00:41:15+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -287,11 +287,7 @@
       "display_name": "湊星いぐれ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/af6d5bbc-39ba-4a25-900d-0dc1ec879c86-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/i_minatoboshi",
-      "is_live": true,
-      "title": "【VALORANT】2027年 フルパの乱 あけおめ",
-      "game_name": "VALORANT",
-      "started_at": "2027-01-01T10:16:04Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_i_minatoboshi-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
@@ -491,11 +487,7 @@
       "display_name": "黒夏クロ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/da704d4c-c97d-4a2b-bd3a-91dbbfd451d7-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/kuronatu_3367",
-      "is_live": true,
-      "title": "【謹賀新年】元日配信署長日記 #10",
-      "game_name": "Grand Theft Auto V",
-      "started_at": "2027-01-01T10:05:44Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kuronatu_3367-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
