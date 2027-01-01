@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T22:26:17+09:00",
+  "updated_at": "2027-01-01T22:36:17+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -594,8 +594,8 @@
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/315a84fd-90c1-4dd8-8a98-7362cf5de213-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/inukuma_ryou",
       "is_live": true,
-      "title": "【 #白銀の城 】あけおめデイリー 【#個人V #Vtuber 】",
-      "game_name": "Silver Palace",
+      "title": "【 #NTE 】あけおめデイリー 【#個人V #Vtuber 】",
+      "game_name": "NTE: Neverness to Everness",
       "started_at": "2027-01-01T08:01:51Z",
       "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_inukuma_ryou-{width}x{height}.jpg"
     },
@@ -1063,7 +1063,11 @@
       "display_name": "酒白ﾚｲ",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/0944bc5c-b13d-4b0c-b353-015692e9d252-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/sakeshiro_rei",
-      "is_live": false
+      "is_live": true,
+      "title": "【飲酒】あけおめ,ことよろ",
+      "game_name": "Escape from Tarkov",
+      "started_at": "2027-01-01T13:34:34Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sakeshiro_rei-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
