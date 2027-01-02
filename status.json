@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T18:06:18+09:00",
+  "updated_at": "2027-01-02T18:56:17+09:00",
   "streamers": [
     {
       "platform": "twitch",
@@ -189,7 +189,11 @@
       "display_name": "千紫万紅",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/29efe5ed-d291-429c-bee8-eca3cb5f3335-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/senshi_bankou",
-      "is_live": false
+      "is_live": true,
+      "title": "【#SUNRISETOWN】華陽 翡翠１２日目「旅人の慌ただしさ」【千紫万紅】",
+      "game_name": "Grand Theft Auto V",
+      "started_at": "2027-01-02T09:53:19Z",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_senshi_bankou-{width}x{height}.jpg"
     },
     {
       "platform": "twitch",
@@ -357,11 +361,7 @@
       "display_name": "よっしー_チャンネル",
       "profile_image_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/3bf06365-99cb-410c-aedd-d1a243de45b6-profile_image-300x300.png",
       "channel_url": "https://www.twitch.tv/channel_yoshi",
-      "is_live": true,
-      "title": "【テイルズオブジアビス】#12 リメイクが決まったので生まれてきた意味を知りに行く【ネタバレ有】",
-      "game_name": "Tales of the Abyss",
-      "started_at": "2027-01-02T07:45:40Z",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/previews-ttv/live_user_channel_yoshi-{width}x{height}.jpg"
+      "is_live": false
     },
     {
       "platform": "twitch",
